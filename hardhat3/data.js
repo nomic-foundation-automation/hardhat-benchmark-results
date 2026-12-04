@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796319330347,
+  "lastUpdate": 1796395617194,
   "repoUrl": "https://github.com/NomicFoundation/hardhat",
   "entries": {
     "Benchmark": [
@@ -450900,6 +450900,2403 @@ window.BENCHMARK_DATA = {
             "range": "± 0.09758073580374223",
             "unit": "s",
             "extra": "{\"times\":[43.74145,43.60345],\"min\":43.60345,\"max\":43.74145,\"median\":43.67245,\"mean\":43.67245,\"user\":{\"times\":[39.0905,38.9285],\"min\":38.9285,\"max\":39.0905,\"median\":39.0095,\"mean\":39.0095},\"system\":{\"times\":[4.65095,4.67495],\"min\":4.65095,\"max\":4.67495,\"median\":4.66295,\"mean\":4.66295}}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "john@kanej.me",
+            "name": "John Kane",
+            "username": "kanej"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a830a5076f985ba1586e23dbb2fadc2073f9a49b",
+          "message": "Merge pull request #8906 from NomicFoundation/chore/remove-version-alpha\n\nchore: remove the unused version-alpha script",
+          "timestamp": "2026-12-04T12:58:03Z",
+          "tree_id": "261ed35645d5e34af6b176ddde4b1d3aa756ea0a",
+          "url": "https://github.com/NomicFoundation/hardhat/commit/a830a5076f985ba1586e23dbb2fadc2073f9a49b"
+        },
+        "date": 1796395616072,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "1inch-aqua / cold compile",
+            "value": 5.206012607050001,
+            "range": "± 0.02004658119133816",
+            "unit": "s",
+            "extra": "{\"times\":[5.220187680550002,5.191837533549998],\"min\":5.191837533549998,\"max\":5.220187680550002,\"median\":5.206012607050001,\"mean\":5.206012607050001}"
+          },
+          {
+            "name": "1inch-aqua / cold compile (peak RSS)",
+            "value": 413,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[413,413],\"min\":413,\"max\":413,\"median\":413,\"mean\":413,\"stddev\":0}"
+          },
+          {
+            "name": "1inch-aqua / cold compile (cpu)",
+            "value": 5.3569,
+            "range": "± 0.01909188309203625",
+            "unit": "s",
+            "extra": "{\"times\":[5.3704,5.343400000000001],\"min\":5.343400000000001,\"max\":5.3704,\"median\":5.3569,\"mean\":5.3569,\"user\":{\"times\":[5.1855,5.189500000000001],\"min\":5.1855,\"max\":5.189500000000001,\"median\":5.1875,\"mean\":5.1875},\"system\":{\"times\":[0.1849,0.1539],\"min\":0.1539,\"max\":0.1849,\"median\":0.1694,\"mean\":0.1694}}"
+          },
+          {
+            "name": "1inch-aqua / edit & compile Solidity test with min deps: test/AquaLifecycle.t.sol",
+            "value": 1.9094188525500027,
+            "range": "± 0.004403762038279727",
+            "unit": "s",
+            "extra": "{\"times\":[1.912532782550002,1.906304922550003],\"min\":1.906304922550003,\"max\":1.912532782550002,\"median\":1.9094188525500027,\"mean\":1.9094188525500027}"
+          },
+          {
+            "name": "1inch-aqua / edit & compile Solidity test with min deps: test/AquaLifecycle.t.sol (peak RSS)",
+            "value": 323,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[323,323],\"min\":323,\"max\":323,\"median\":323,\"mean\":323,\"stddev\":0}"
+          },
+          {
+            "name": "1inch-aqua / edit & compile Solidity test with min deps: test/AquaLifecycle.t.sol (cpu)",
+            "value": 2.0754,
+            "range": "± 0.004242640687119132",
+            "unit": "s",
+            "extra": "{\"times\":[2.0724,2.0784],\"min\":2.0724,\"max\":2.0784,\"median\":2.0754,\"mean\":2.0754,\"user\":{\"times\":[1.9285,1.9335],\"min\":1.9285,\"max\":1.9335,\"median\":1.931,\"mean\":1.931},\"system\":{\"times\":[0.1439,0.1449],\"min\":0.1439,\"max\":0.1449,\"median\":0.1444,\"mean\":0.1444}}"
+          },
+          {
+            "name": "1inch-aqua / edit & compile Solidity test with max deps: test/AquaStorageTest.t.sol",
+            "value": 1.973937818550002,
+            "range": "± 0.007014828781132834",
+            "unit": "s",
+            "extra": "{\"times\":[1.9788980515500036,1.9689775855500005],\"min\":1.9689775855500005,\"max\":1.9788980515500036,\"median\":1.973937818550002,\"mean\":1.973937818550002}"
+          },
+          {
+            "name": "1inch-aqua / edit & compile Solidity test with max deps: test/AquaStorageTest.t.sol (peak RSS)",
+            "value": 324,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[324,324],\"min\":324,\"max\":324,\"median\":324,\"mean\":324,\"stddev\":0}"
+          },
+          {
+            "name": "1inch-aqua / edit & compile Solidity test with max deps: test/AquaStorageTest.t.sol (cpu)",
+            "value": 2.1434,
+            "range": "± 0.007071067811865324",
+            "unit": "s",
+            "extra": "{\"times\":[2.1384000000000003,2.1484],\"min\":2.1384000000000003,\"max\":2.1484,\"median\":2.1434,\"mean\":2.1434,\"user\":{\"times\":[1.9645000000000001,1.9935],\"min\":1.9645000000000001,\"max\":1.9935,\"median\":1.979,\"mean\":1.979},\"system\":{\"times\":[0.1739,0.1549],\"min\":0.1549,\"max\":0.1739,\"median\":0.1644,\"mean\":0.1644}}"
+          },
+          {
+            "name": "1inch-aqua / edit & compile Solidity contract: src/Aqua.sol",
+            "value": 5.15541093655,
+            "range": "± 0.0009578595737152599",
+            "unit": "s",
+            "extra": "{\"times\":[5.1547336275500015,5.156088245549999],\"min\":5.1547336275500015,\"max\":5.156088245549999,\"median\":5.15541093655,\"mean\":5.15541093655}"
+          },
+          {
+            "name": "1inch-aqua / edit & compile Solidity contract: src/Aqua.sol (peak RSS)",
+            "value": 412,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[412,412],\"min\":412,\"max\":412,\"median\":412,\"mean\":412,\"stddev\":0}"
+          },
+          {
+            "name": "1inch-aqua / edit & compile Solidity contract: src/Aqua.sol (cpu)",
+            "value": 5.3279,
+            "range": "± 0.031819805153393964",
+            "unit": "s",
+            "extra": "{\"times\":[5.3504,5.305400000000001],\"min\":5.305400000000001,\"max\":5.3504,\"median\":5.3279,\"mean\":5.3279,\"user\":{\"times\":[5.1685,5.1245],\"min\":5.1245,\"max\":5.1685,\"median\":5.1465,\"mean\":5.1465},\"system\":{\"times\":[0.1819,0.1809],\"min\":0.1809,\"max\":0.1819,\"median\":0.1814,\"mean\":0.1814}}"
+          },
+          {
+            "name": "1inch-aqua / warm compile",
+            "value": 0.23416875404999954,
+            "range": "± 0.00306204742707223",
+            "unit": "s",
+            "extra": "{\"times\":[0.23633394854999715,0.23200355955000196],\"min\":0.23200355955000196,\"max\":0.23633394854999715,\"median\":0.23416875404999954,\"mean\":0.23416875404999954}"
+          },
+          {
+            "name": "1inch-aqua / warm compile (peak RSS)",
+            "value": 109,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[109,109],\"min\":109,\"max\":109,\"median\":109,\"mean\":109,\"stddev\":0}"
+          },
+          {
+            "name": "1inch-aqua / warm compile (cpu)",
+            "value": 0.3088,
+            "range": "± 0.00777817459305203",
+            "unit": "s",
+            "extra": "{\"times\":[0.3143,0.3033],\"min\":0.3033,\"max\":0.3143,\"median\":0.3088,\"mean\":0.3088,\"user\":{\"times\":[0.27830000000000005,0.26930000000000004],\"min\":0.26930000000000004,\"max\":0.27830000000000005,\"median\":0.27380000000000004,\"mean\":0.27380000000000004},\"system\":{\"times\":[0.036,0.034],\"min\":0.034,\"max\":0.036,\"median\":0.035,\"mean\":0.035}}"
+          },
+          {
+            "name": "1inch-aqua / test solidity",
+            "value": 0.25341480170000213,
+            "range": "± 0.0013820004783762696",
+            "unit": "s",
+            "extra": "{\"times\":[0.2515561293000028,0.25305811230000474,0.2553455883000024,0.25393747229999647,0.25317670630000433],\"min\":0.2515561293000028,\"max\":0.2553455883000024,\"median\":0.25317670630000433,\"mean\":0.25341480170000213}"
+          },
+          {
+            "name": "1inch-aqua / test solidity (peak RSS)",
+            "value": 224.4,
+            "range": "± 1.6733200530681511",
+            "unit": "MB",
+            "extra": "{\"times\":[224,227,225,223,223],\"min\":223,\"max\":227,\"median\":224,\"mean\":224.4,\"stddev\":1.6733200530681511}"
+          },
+          {
+            "name": "1inch-aqua / test solidity (cpu)",
+            "value": 0.39869999999999994,
+            "range": "± 0.0008366600265340763",
+            "unit": "s",
+            "extra": "{\"times\":[0.39949999999999997,0.39849999999999997,0.39749999999999996,0.39849999999999997,0.39949999999999997],\"min\":0.39749999999999996,\"max\":0.39949999999999997,\"median\":0.39849999999999997,\"mean\":0.39869999999999994,\"user\":{\"times\":[0.2965,0.2975,0.2975,0.3025,0.3045],\"min\":0.2965,\"max\":0.3045,\"median\":0.2975,\"mean\":0.29969999999999997},\"system\":{\"times\":[0.103,0.101,0.1,0.096,0.095],\"min\":0.095,\"max\":0.103,\"median\":0.1,\"mean\":0.099}}"
+          },
+          {
+            "name": "1inch-aqua / test solidity -vvv",
+            "value": 0.253991166450001,
+            "range": "± 0.0014924774096317336",
+            "unit": "s",
+            "extra": "{\"times\":[0.25566121684999593,0.2551966398500044,0.2519046508499996,0.25355854085000096,0.25363478385000415],\"min\":0.2519046508499996,\"max\":0.25566121684999593,\"median\":0.25363478385000415,\"mean\":0.253991166450001}"
+          },
+          {
+            "name": "1inch-aqua / test solidity -vvv (peak RSS)",
+            "value": 232.6,
+            "range": "± 1.3416407864998738",
+            "unit": "MB",
+            "extra": "{\"times\":[234,232,232,234,231],\"min\":231,\"max\":234,\"median\":232,\"mean\":232.6,\"stddev\":1.3416407864998738}"
+          },
+          {
+            "name": "1inch-aqua / test solidity -vvv (cpu)",
+            "value": 0.40490000000000004,
+            "range": "± 0.00507937003968011",
+            "unit": "s",
+            "extra": "{\"times\":[0.4103,0.40030000000000004,0.4033,0.4103,0.4003],\"min\":0.4003,\"max\":0.4103,\"median\":0.4033,\"mean\":0.40490000000000004,\"user\":{\"times\":[0.2993,0.32230000000000003,0.2883,0.3033,0.3143],\"min\":0.2883,\"max\":0.32230000000000003,\"median\":0.3033,\"mean\":0.3055},\"system\":{\"times\":[0.111,0.078,0.115,0.107,0.086],\"min\":0.078,\"max\":0.115,\"median\":0.107,\"mean\":0.0994}}"
+          },
+          {
+            "name": "1inch-aqua / test solidity -vvvv",
+            "value": 0.25537777700000264,
+            "range": "± 0.002690866692772511",
+            "unit": "s",
+            "extra": "{\"times\":[0.2582336260000051,0.25324805099999903,0.25212073500000076,0.2555341040000025,0.25775236900000564],\"min\":0.25212073500000076,\"max\":0.2582336260000051,\"median\":0.2555341040000025,\"mean\":0.25537777700000264}"
+          },
+          {
+            "name": "1inch-aqua / test solidity -vvvv (peak RSS)",
+            "value": 233.4,
+            "range": "± 1.6733200530681511",
+            "unit": "MB",
+            "extra": "{\"times\":[235,231,233,233,235],\"min\":231,\"max\":235,\"median\":233,\"mean\":233.4,\"stddev\":1.6733200530681511}"
+          },
+          {
+            "name": "1inch-aqua / test solidity -vvvv (cpu)",
+            "value": 0.4126,
+            "range": "± 0.004979959839195498",
+            "unit": "s",
+            "extra": "{\"times\":[0.4192,0.4072,0.4112,0.4092,0.4162],\"min\":0.4072,\"max\":0.4192,\"median\":0.4112,\"mean\":0.4126,\"user\":{\"times\":[0.3232,0.3142,0.3152,0.3112,0.3212],\"min\":0.3112,\"max\":0.3232,\"median\":0.3152,\"mean\":0.31699999999999995},\"system\":{\"times\":[0.096,0.093,0.096,0.098,0.095],\"min\":0.093,\"max\":0.098,\"median\":0.096,\"mean\":0.09559999999999999}}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / cold compile",
+            "value": 85.21185392244999,
+            "range": "± 0.005915033077414486",
+            "unit": "s",
+            "extra": "{\"times\":[85.21603648244998,85.20767136245001],\"min\":85.20767136245001,\"max\":85.21603648244998,\"median\":85.21185392244999,\"mean\":85.21185392244999}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / cold compile (peak RSS)",
+            "value": 1716.5,
+            "range": "± 0.7071067811865476",
+            "unit": "MB",
+            "extra": "{\"times\":[1716,1717],\"min\":1716,\"max\":1717,\"median\":1716.5,\"mean\":1716.5,\"stddev\":0.7071067811865476}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / cold compile (cpu)",
+            "value": 85.4378,
+            "range": "± 0.003535533905929522",
+            "unit": "s",
+            "extra": "{\"times\":[85.4403,85.4353],\"min\":85.4353,\"max\":85.4403,\"median\":85.4378,\"mean\":85.4378,\"user\":{\"times\":[84.8523,84.8353],\"min\":84.8353,\"max\":84.8523,\"median\":84.8438,\"mean\":84.8438},\"system\":{\"times\":[0.588,0.6],\"min\":0.588,\"max\":0.6,\"median\":0.594,\"mean\":0.594}}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / edit & compile Solidity test with min deps: test/libraries/FeeCalcLib.t.sol",
+            "value": 5.366575157450023,
+            "range": "± 0.005434074601219676",
+            "unit": "s",
+            "extra": "{\"times\":[5.370417628450019,5.362732686450027],\"min\":5.362732686450027,\"max\":5.370417628450019,\"median\":5.366575157450023,\"mean\":5.366575157450023}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / edit & compile Solidity test with min deps: test/libraries/FeeCalcLib.t.sol (peak RSS)",
+            "value": 430,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[430,430],\"min\":430,\"max\":430,\"median\":430,\"mean\":430,\"stddev\":0}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / edit & compile Solidity test with min deps: test/libraries/FeeCalcLib.t.sol (cpu)",
+            "value": 5.5628,
+            "range": "± 0.016263455967290372",
+            "unit": "s",
+            "extra": "{\"times\":[5.5743,5.5513],\"min\":5.5513,\"max\":5.5743,\"median\":5.5628,\"mean\":5.5628,\"user\":{\"times\":[5.3803,5.3373],\"min\":5.3373,\"max\":5.3803,\"median\":5.3588000000000005,\"mean\":5.3588000000000005},\"system\":{\"times\":[0.194,0.214],\"min\":0.194,\"max\":0.214,\"median\":0.20400000000000001,\"mean\":0.20400000000000001}}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / edit & compile Solidity test with max deps: test/integration/MerkleStorageInvalidator.t.sol",
+            "value": 19.061558934449984,
+            "range": "± 0.036189034924936435",
+            "unit": "s",
+            "extra": "{\"times\":[19.08714844645,19.035969422449963],\"min\":19.035969422449963,\"max\":19.08714844645,\"median\":19.061558934449984,\"mean\":19.061558934449984}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / edit & compile Solidity test with max deps: test/integration/MerkleStorageInvalidator.t.sol (peak RSS)",
+            "value": 631.5,
+            "range": "± 0.7071067811865476",
+            "unit": "MB",
+            "extra": "{\"times\":[632,631],\"min\":631,\"max\":632,\"median\":631.5,\"mean\":631.5,\"stddev\":0.7071067811865476}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / edit & compile Solidity test with max deps: test/integration/MerkleStorageInvalidator.t.sol (cpu)",
+            "value": 19.2508,
+            "range": "± 0.03464823227814047",
+            "unit": "s",
+            "extra": "{\"times\":[19.2753,19.226300000000002],\"min\":19.226300000000002,\"max\":19.2753,\"median\":19.2508,\"mean\":19.2508,\"user\":{\"times\":[19.038300000000003,18.965300000000003],\"min\":18.965300000000003,\"max\":19.038300000000003,\"median\":19.001800000000003,\"mean\":19.001800000000003},\"system\":{\"times\":[0.237,0.261],\"min\":0.237,\"max\":0.261,\"median\":0.249,\"mean\":0.249}}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / edit & compile Solidity contract: contracts/libraries/TimelocksLib.sol",
+            "value": 81.95508487245002,
+            "range": "± 0.09308550667486973",
+            "unit": "s",
+            "extra": "{\"times\":[82.02090626545001,81.88926347945004],\"min\":81.88926347945004,\"max\":82.02090626545001,\"median\":81.95508487245002,\"mean\":81.95508487245002}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / edit & compile Solidity contract: contracts/libraries/TimelocksLib.sol (peak RSS)",
+            "value": 1717,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[1717,1717],\"min\":1717,\"max\":1717,\"median\":1717,\"mean\":1717,\"stddev\":0}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / edit & compile Solidity contract: contracts/libraries/TimelocksLib.sol (cpu)",
+            "value": 82.19630000000001,
+            "range": "± 0.1032375900532365",
+            "unit": "s",
+            "extra": "{\"times\":[82.2693,82.1233],\"min\":82.1233,\"max\":82.2693,\"median\":82.19630000000001,\"mean\":82.19630000000001,\"user\":{\"times\":[81.7253,81.5473],\"min\":81.5473,\"max\":81.7253,\"median\":81.6363,\"mean\":81.6363},\"system\":{\"times\":[0.544,0.576],\"min\":0.544,\"max\":0.576,\"median\":0.56,\"mean\":0.56}}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / warm compile",
+            "value": 0.27566221170000205,
+            "range": "± 0.0017741761688193503",
+            "unit": "s",
+            "extra": "{\"times\":[0.27440767970001034,0.2769167436999938],\"min\":0.27440767970001034,\"max\":0.2769167436999938,\"median\":0.27566221170000205,\"mean\":0.27566221170000205}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / warm compile (peak RSS)",
+            "value": 133,
+            "range": "± 1.4142135623730951",
+            "unit": "MB",
+            "extra": "{\"times\":[132,134],\"min\":132,\"max\":134,\"median\":133,\"mean\":133,\"stddev\":1.4142135623730951}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / warm compile (cpu)",
+            "value": 0.3675,
+            "range": "± 0.0014142135623730963",
+            "unit": "s",
+            "extra": "{\"times\":[0.3685,0.3665],\"min\":0.3665,\"max\":0.3685,\"median\":0.3675,\"mean\":0.3675,\"user\":{\"times\":[0.3175,0.3135],\"min\":0.3135,\"max\":0.3175,\"median\":0.3155,\"mean\":0.3155},\"system\":{\"times\":[0.051,0.053],\"min\":0.051,\"max\":0.053,\"median\":0.052,\"mean\":0.052}}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / test solidity",
+            "value": 1.0375009565333477,
+            "range": "± 0.019021668054533755",
+            "unit": "s",
+            "extra": "{\"times\":[1.0413138254000367,1.0320430263999878,1.0257187654000153,1.0425347394000417,1.0200037033999831,1.0221140044000494,1.0131328613999793,1.0369760134000243,1.0751697093999972,1.0178756804000149,1.072264037400033,1.0610145443999934,1.040588810400004,1.0255222064000116,1.0362424204000416],\"min\":1.0131328613999793,\"max\":1.0751697093999972,\"median\":1.0362424204000416,\"mean\":1.0375009565333477}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / test solidity (peak RSS)",
+            "value": 485.8,
+            "range": "± 12.468245380050188",
+            "unit": "MB",
+            "extra": "{\"times\":[477,503,510,465,473,481,498,477,493,496,483,494,480,479,478],\"min\":465,\"max\":510,\"median\":481,\"mean\":485.8,\"stddev\":12.468245380050188}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / test solidity (cpu)",
+            "value": 8.2096,
+            "range": "± 0.08291320763304261",
+            "unit": "s",
+            "extra": "{\"times\":[8.1914,8.1814,8.186399999999999,8.161399999999999,8.3864,8.231399999999999,8.2404,8.1984,8.2944,8.157399999999999,8.2464,8.2834,8.0944,8.2484,8.042399999999999],\"min\":8.042399999999999,\"max\":8.3864,\"median\":8.1984,\"mean\":8.2096,\"user\":{\"times\":[8.0204,8.0204,8.0124,7.977399999999999,8.2134,8.061399999999999,8.0754,8.0114,8.103399999999999,7.9514,8.0794,8.1054,7.9254,8.0634,7.860399999999999],\"min\":7.860399999999999,\"max\":8.2134,\"median\":8.0204,\"mean\":8.032066666666667},\"system\":{\"times\":[0.171,0.161,0.174,0.184,0.173,0.17,0.165,0.187,0.191,0.206,0.167,0.178,0.169,0.185,0.182],\"min\":0.161,\"max\":0.206,\"median\":0.174,\"mean\":0.17753333333333335}}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / test solidity -vvv",
+            "value": 1.2051821545166495,
+            "range": "± 0.017186504049671873",
+            "unit": "s",
+            "extra": "{\"times\":[1.189205929249982,1.2015258012500039,1.2082730802499484,1.1865906652500182,1.1900224402500228,1.2060804142499604,1.2110572242499822,1.2085307282499764,1.2269276362499717,1.239501207249987,1.194062352249972,1.1795682582500069,1.2312122492499677,1.2101265592499897,1.1950477722499548],\"min\":1.1795682582500069,\"max\":1.239501207249987,\"median\":1.2060804142499604,\"mean\":1.2051821545166495}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / test solidity -vvv (peak RSS)",
+            "value": 494,
+            "range": "± 11.282097069504157",
+            "unit": "MB",
+            "extra": "{\"times\":[489,488,472,490,513,486,497,482,502,506,490,491,514,493,497],\"min\":472,\"max\":514,\"median\":491,\"mean\":494,\"stddev\":11.282097069504157}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / test solidity -vvv (cpu)",
+            "value": 9.967333333333332,
+            "range": "± 0.1397331470373172",
+            "unit": "s",
+            "extra": "{\"times\":[9.961599999999999,9.708599999999999,9.770599999999998,9.8566,9.9156,9.791599999999999,10.1446,9.987599999999999,9.9786,9.9866,10.0586,10.0916,10.083599999999999,9.9786,10.1956],\"min\":9.708599999999999,\"max\":10.1956,\"median\":9.9786,\"mean\":9.967333333333332,\"user\":{\"times\":[9.769599999999999,9.541599999999999,9.612599999999999,9.6786,9.7386,9.5926,9.9666,9.7976,9.7716,9.7876,9.8996,9.9376,9.913599999999999,9.8186,10.0336],\"min\":9.541599999999999,\"max\":10.0336,\"median\":9.7876,\"mean\":9.790666666666668},\"system\":{\"times\":[0.192,0.167,0.158,0.178,0.177,0.199,0.178,0.19,0.207,0.199,0.159,0.154,0.17,0.16,0.162],\"min\":0.154,\"max\":0.207,\"median\":0.177,\"mean\":0.17666666666666667}}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / test solidity -vvvv",
+            "value": 1.2169605180666705,
+            "range": "± 0.013407237550797016",
+            "unit": "s",
+            "extra": "{\"times\":[1.2000430570000085,1.2258974140000414,1.2131457869999926,1.2128135499999977,1.2401442930000253,1.201414284999983,1.2237794990000317,1.2275590500000166,1.205666807999986,1.2184960319999723,1.2100581930000103,1.2136453509999905,1.2426822920000182,1.1990382940000042,1.22002386599998],\"min\":1.1990382940000042,\"max\":1.2426822920000182,\"median\":1.2136453509999905,\"mean\":1.2169605180666705}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / test solidity -vvvv (peak RSS)",
+            "value": 505.53333333333336,
+            "range": "± 17.783887838902565",
+            "unit": "MB",
+            "extra": "{\"times\":[490,493,511,490,497,475,504,495,500,528,504,536,509,539,512],\"min\":475,\"max\":539,\"median\":504,\"mean\":505.53333333333336,\"stddev\":17.783887838902565}"
+          },
+          {
+            "name": "1inch-cross-chain-swap / test solidity -vvvv (cpu)",
+            "value": 10.084933333333332,
+            "range": "± 0.155972921947857",
+            "unit": "s",
+            "extra": "{\"times\":[10.016399999999999,9.8894,9.8734,10.0794,10.167399999999999,10.229399999999998,9.984399999999999,10.306399999999998,10.3064,10.110399999999998,10.0084,9.888399999999999,10.0444,10.343399999999999,10.026399999999999],\"min\":9.8734,\"max\":10.343399999999999,\"median\":10.0444,\"mean\":10.084933333333332,\"user\":{\"times\":[9.8164,9.7014,9.6814,9.901399999999999,9.9644,10.055399999999999,9.7944,10.109399999999999,10.0994,9.907399999999999,9.8234,9.7074,9.8614,10.151399999999999,9.8524],\"min\":9.6814,\"max\":10.151399999999999,\"median\":9.8614,\"mean\":9.895133333333332},\"system\":{\"times\":[0.2,0.188,0.192,0.178,0.203,0.174,0.19,0.197,0.207,0.203,0.185,0.181,0.183,0.192,0.174],\"min\":0.174,\"max\":0.207,\"median\":0.19,\"mean\":0.1898}}"
+          },
+          {
+            "name": "1inch-solidity-utils / cold compile",
+            "value": 3.7002181454499543,
+            "range": "± 0.011102466712061968",
+            "unit": "s",
+            "extra": "{\"times\":[3.7080687749499512,3.6923675159499574],\"min\":3.6923675159499574,\"max\":3.7080687749499512,\"median\":3.7002181454499543,\"mean\":3.7002181454499543}"
+          },
+          {
+            "name": "1inch-solidity-utils / cold compile (peak RSS)",
+            "value": 284.5,
+            "range": "± 6.363961030678928",
+            "unit": "MB",
+            "extra": "{\"times\":[289,280],\"min\":280,\"max\":289,\"median\":284.5,\"mean\":284.5,\"stddev\":6.363961030678928}"
+          },
+          {
+            "name": "1inch-solidity-utils / cold compile (cpu)",
+            "value": 3.8924000000000003,
+            "range": "± 0.01272792206135771",
+            "unit": "s",
+            "extra": "{\"times\":[3.9014,3.8834000000000004],\"min\":3.8834000000000004,\"max\":3.9014,\"median\":3.8924000000000003,\"mean\":3.8924000000000003,\"user\":{\"times\":[3.7534,3.7234000000000003],\"min\":3.7234000000000003,\"max\":3.7534,\"median\":3.7384000000000004,\"mean\":3.7384000000000004},\"system\":{\"times\":[0.148,0.16],\"min\":0.148,\"max\":0.16,\"median\":0.154,\"mean\":0.154}}"
+          },
+          {
+            "name": "1inch-solidity-utils / edit & compile Solidity mock with min deps: contracts/tests/mocks/CalldataPtrMock.sol",
+            "value": 0.5145640994500019,
+            "range": "± 0.0010457918375054677",
+            "unit": "s",
+            "extra": "{\"times\":[0.5138246129499923,0.5153035859500116],\"min\":0.5138246129499923,\"max\":0.5153035859500116,\"median\":0.5145640994500019,\"mean\":0.5145640994500019}"
+          },
+          {
+            "name": "1inch-solidity-utils / edit & compile Solidity mock with min deps: contracts/tests/mocks/CalldataPtrMock.sol (peak RSS)",
+            "value": 249,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[249,249],\"min\":249,\"max\":249,\"median\":249,\"mean\":249,\"stddev\":0}"
+          },
+          {
+            "name": "1inch-solidity-utils / edit & compile Solidity mock with min deps: contracts/tests/mocks/CalldataPtrMock.sol (cpu)",
+            "value": 0.6514,
+            "range": "± 0.004242640687119289",
+            "unit": "s",
+            "extra": "{\"times\":[0.6484,0.6544],\"min\":0.6484,\"max\":0.6544,\"median\":0.6514,\"mean\":0.6514,\"user\":{\"times\":[0.5484,0.5574],\"min\":0.5484,\"max\":0.5574,\"median\":0.5529,\"mean\":0.5529},\"system\":{\"times\":[0.1,0.097],\"min\":0.097,\"max\":0.1,\"median\":0.0985,\"mean\":0.0985}}"
+          },
+          {
+            "name": "1inch-solidity-utils / edit & compile Solidity mock with max deps: contracts/tests/mocks/SafeERC20Helper.sol",
+            "value": 1.0425415499500117,
+            "range": "± 0.00018381382201924075",
+            "unit": "s",
+            "extra": "{\"times\":[1.042411573949986,1.0426715259500372],\"min\":1.042411573949986,\"max\":1.0426715259500372,\"median\":1.0425415499500117,\"mean\":1.0425415499500117}"
+          },
+          {
+            "name": "1inch-solidity-utils / edit & compile Solidity mock with max deps: contracts/tests/mocks/SafeERC20Helper.sol (peak RSS)",
+            "value": 260.5,
+            "range": "± 3.5355339059327378",
+            "unit": "MB",
+            "extra": "{\"times\":[263,258],\"min\":258,\"max\":263,\"median\":260.5,\"mean\":260.5,\"stddev\":3.5355339059327378}"
+          },
+          {
+            "name": "1inch-solidity-utils / edit & compile Solidity mock with max deps: contracts/tests/mocks/SafeERC20Helper.sol (cpu)",
+            "value": 1.2144,
+            "range": "± 0.018384776310850254",
+            "unit": "s",
+            "extra": "{\"times\":[1.2014,1.2274],\"min\":1.2014,\"max\":1.2274,\"median\":1.2144,\"mean\":1.2144,\"user\":{\"times\":[1.0714000000000001,1.0924],\"min\":1.0714000000000001,\"max\":1.0924,\"median\":1.0819,\"mean\":1.0819},\"system\":{\"times\":[0.13,0.135],\"min\":0.13,\"max\":0.135,\"median\":0.1325,\"mean\":0.1325}}"
+          },
+          {
+            "name": "1inch-solidity-utils / edit & compile Solidity contract: contracts/libraries/RevertReasonForwarder.sol",
+            "value": 1.363057549449953,
+            "range": "± 0.001870538559647836",
+            "unit": "s",
+            "extra": "{\"times\":[1.361734878949955,1.3643802199499508],\"min\":1.361734878949955,\"max\":1.3643802199499508,\"median\":1.363057549449953,\"mean\":1.363057549449953}"
+          },
+          {
+            "name": "1inch-solidity-utils / edit & compile Solidity contract: contracts/libraries/RevertReasonForwarder.sol (peak RSS)",
+            "value": 312,
+            "range": "± 5.656854249492381",
+            "unit": "MB",
+            "extra": "{\"times\":[308,316],\"min\":308,\"max\":316,\"median\":312,\"mean\":312,\"stddev\":5.656854249492381}"
+          },
+          {
+            "name": "1inch-solidity-utils / edit & compile Solidity contract: contracts/libraries/RevertReasonForwarder.sol (cpu)",
+            "value": 1.5224000000000002,
+            "range": "± 2.220446049250313e-16",
+            "unit": "s",
+            "extra": "{\"times\":[1.5224000000000002,1.5224],\"min\":1.5224,\"max\":1.5224000000000002,\"median\":1.5224000000000002,\"mean\":1.5224000000000002,\"user\":{\"times\":[1.3884,1.3804],\"min\":1.3804,\"max\":1.3884,\"median\":1.3844,\"mean\":1.3844},\"system\":{\"times\":[0.134,0.142],\"min\":0.134,\"max\":0.142,\"median\":0.138,\"mean\":0.138}}"
+          },
+          {
+            "name": "1inch-solidity-utils / warm compile",
+            "value": 0.5053691959499789,
+            "range": "± 0.0010211583585595697",
+            "unit": "s",
+            "extra": "{\"times\":[0.5046471279499761,0.5060912639499817],\"min\":0.5046471279499761,\"max\":0.5060912639499817,\"median\":0.5053691959499789,\"mean\":0.5053691959499789}"
+          },
+          {
+            "name": "1inch-solidity-utils / warm compile (peak RSS)",
+            "value": 251.5,
+            "range": "± 0.7071067811865476",
+            "unit": "MB",
+            "extra": "{\"times\":[252,251],\"min\":251,\"max\":252,\"median\":251.5,\"mean\":251.5,\"stddev\":0.7071067811865476}"
+          },
+          {
+            "name": "1inch-solidity-utils / warm compile (cpu)",
+            "value": 0.6485000000000001,
+            "range": "± 0.0014142135623730178",
+            "unit": "s",
+            "extra": "{\"times\":[0.6475000000000001,0.6495],\"min\":0.6475000000000001,\"max\":0.6495,\"median\":0.6485000000000001,\"mean\":0.6485000000000001,\"user\":{\"times\":[0.5515000000000001,0.5675],\"min\":0.5515000000000001,\"max\":0.5675,\"median\":0.5595000000000001,\"mean\":0.5595000000000001},\"system\":{\"times\":[0.096,0.082],\"min\":0.082,\"max\":0.096,\"median\":0.089,\"mean\":0.089}}"
+          },
+          {
+            "name": "1inch-solidity-utils / test mocha",
+            "value": 4.862214719000027,
+            "range": "± 0.18830572700284698",
+            "unit": "s",
+            "extra": "{\"times\":[4.7290624625000515,4.995366975500003],\"min\":4.7290624625000515,\"max\":4.995366975500003,\"median\":4.862214719000027,\"mean\":4.862214719000027}"
+          },
+          {
+            "name": "1inch-solidity-utils / test mocha (peak RSS)",
+            "value": 439,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[439,439],\"min\":439,\"max\":439,\"median\":439,\"mean\":439,\"stddev\":0}"
+          },
+          {
+            "name": "1inch-solidity-utils / test mocha (cpu)",
+            "value": 1.95085,
+            "range": "± 0.013435028842544494",
+            "unit": "s",
+            "extra": "{\"times\":[1.94135,1.96035],\"min\":1.94135,\"max\":1.96035,\"median\":1.95085,\"mean\":1.95085,\"user\":{\"times\":[1.78135,1.82835],\"min\":1.78135,\"max\":1.82835,\"median\":1.80485,\"mean\":1.80485},\"system\":{\"times\":[0.16,0.132],\"min\":0.132,\"max\":0.16,\"median\":0.14600000000000002,\"mean\":0.14600000000000002}}"
+          },
+          {
+            "name": "1inch-solidity-utils / test mocha -vvv",
+            "value": 4.9829788306000005,
+            "range": "± 0.022703800086728353",
+            "unit": "s",
+            "extra": "{\"times\":[4.999032841600029,4.966924819599971],\"min\":4.966924819599971,\"max\":4.999032841600029,\"median\":4.9829788306000005,\"mean\":4.9829788306000005}"
+          },
+          {
+            "name": "1inch-solidity-utils / test mocha -vvv (peak RSS)",
+            "value": 434.5,
+            "range": "± 9.192388155425117",
+            "unit": "MB",
+            "extra": "{\"times\":[428,441],\"min\":428,\"max\":441,\"median\":434.5,\"mean\":434.5,\"stddev\":9.192388155425117}"
+          },
+          {
+            "name": "1inch-solidity-utils / test mocha -vvv (cpu)",
+            "value": 2.0012499999999998,
+            "range": "± 0.008485281374238578",
+            "unit": "s",
+            "extra": "{\"times\":[2.00725,1.99525],\"min\":1.99525,\"max\":2.00725,\"median\":2.0012499999999998,\"mean\":2.0012499999999998,\"user\":{\"times\":[1.85725,1.81025],\"min\":1.81025,\"max\":1.85725,\"median\":1.83375,\"mean\":1.83375},\"system\":{\"times\":[0.15,0.185],\"min\":0.15,\"max\":0.185,\"median\":0.16749999999999998,\"mean\":0.16749999999999998}}"
+          },
+          {
+            "name": "1inch-solidity-utils / test mocha -vvvv",
+            "value": 5.007467181249988,
+            "range": "± 0.018811339890856756",
+            "unit": "s",
+            "extra": "{\"times\":[4.994165555249958,5.020768807250017],\"min\":4.994165555249958,\"max\":5.020768807250017,\"median\":5.007467181249988,\"mean\":5.007467181249988}"
+          },
+          {
+            "name": "1inch-solidity-utils / test mocha -vvvv (peak RSS)",
+            "value": 440.5,
+            "range": "± 12.020815280171307",
+            "unit": "MB",
+            "extra": "{\"times\":[432,449],\"min\":432,\"max\":449,\"median\":440.5,\"mean\":440.5,\"stddev\":12.020815280171307}"
+          },
+          {
+            "name": "1inch-solidity-utils / test mocha -vvvv (cpu)",
+            "value": 2.02485,
+            "range": "± 0.06293250352560287",
+            "unit": "s",
+            "extra": "{\"times\":[2.06935,1.9803499999999998],\"min\":1.9803499999999998,\"max\":2.06935,\"median\":2.02485,\"mean\":2.02485,\"user\":{\"times\":[1.9173499999999999,1.81835],\"min\":1.81835,\"max\":1.9173499999999999,\"median\":1.8678499999999998,\"mean\":1.8678499999999998},\"system\":{\"times\":[0.152,0.162],\"min\":0.152,\"max\":0.162,\"median\":0.157,\"mean\":0.157}}"
+          },
+          {
+            "name": "1inch-swap-vm / cold compile",
+            "value": 164.05240538229998,
+            "range": "± 0.2074923673534012",
+            "unit": "s",
+            "extra": "{\"times\":[164.19912464230003,163.90568612229995],\"min\":163.90568612229995,\"max\":164.19912464230003,\"median\":164.05240538229998,\"mean\":164.05240538229998}"
+          },
+          {
+            "name": "1inch-swap-vm / cold compile (peak RSS)",
+            "value": 4006,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[4006,4006],\"min\":4006,\"max\":4006,\"median\":4006,\"mean\":4006,\"stddev\":0}"
+          },
+          {
+            "name": "1inch-swap-vm / cold compile (cpu)",
+            "value": 164.63885,
+            "range": "± 0.2029396462005234",
+            "unit": "s",
+            "extra": "{\"times\":[164.78234999999998,164.49535],\"min\":164.49535,\"max\":164.78234999999998,\"median\":164.63885,\"mean\":164.63885,\"user\":{\"times\":[163.45635,163.22035],\"min\":163.22035,\"max\":163.45635,\"median\":163.33835,\"mean\":163.33835},\"system\":{\"times\":[1.326,1.275],\"min\":1.275,\"max\":1.326,\"median\":1.3005,\"mean\":1.3005}}"
+          },
+          {
+            "name": "1inch-swap-vm / edit & compile Solidity test with min deps: test/ProtocolFeeProviderMock.t.sol",
+            "value": 1.5084408028000267,
+            "range": "± 0.013513946909153878",
+            "unit": "s",
+            "extra": "{\"times\":[1.4988849992999689,1.5179966063000843],\"min\":1.4988849992999689,\"max\":1.5179966063000843,\"median\":1.5084408028000267,\"mean\":1.5084408028000267}"
+          },
+          {
+            "name": "1inch-swap-vm / edit & compile Solidity test with min deps: test/ProtocolFeeProviderMock.t.sol (peak RSS)",
+            "value": 303.5,
+            "range": "± 0.7071067811865476",
+            "unit": "MB",
+            "extra": "{\"times\":[303,304],\"min\":303,\"max\":304,\"median\":303.5,\"mean\":303.5,\"stddev\":0.7071067811865476}"
+          },
+          {
+            "name": "1inch-swap-vm / edit & compile Solidity test with min deps: test/ProtocolFeeProviderMock.t.sol (cpu)",
+            "value": 1.7643499999999999,
+            "range": "± 0.016970562748476997",
+            "unit": "s",
+            "extra": "{\"times\":[1.75235,1.7763499999999999],\"min\":1.75235,\"max\":1.7763499999999999,\"median\":1.7643499999999999,\"mean\":1.7643499999999999,\"user\":{\"times\":[1.57935,1.58035],\"min\":1.57935,\"max\":1.58035,\"median\":1.57985,\"mean\":1.57985},\"system\":{\"times\":[0.173,0.196],\"min\":0.173,\"max\":0.196,\"median\":0.1845,\"mean\":0.1845}}"
+          },
+          {
+            "name": "1inch-swap-vm / edit & compile Solidity test with max deps: test/TransferModesCombinations.t.sol",
+            "value": 7.865218953800003,
+            "range": "± 0.0004949584833821653",
+            "unit": "s",
+            "extra": "{\"times\":[7.865568942300008,7.864868965299998],\"min\":7.864868965299998,\"max\":7.865568942300008,\"median\":7.865218953800003,\"mean\":7.865218953800003}"
+          },
+          {
+            "name": "1inch-swap-vm / edit & compile Solidity test with max deps: test/TransferModesCombinations.t.sol (peak RSS)",
+            "value": 460,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[460,460],\"min\":460,\"max\":460,\"median\":460,\"mean\":460,\"stddev\":0}"
+          },
+          {
+            "name": "1inch-swap-vm / edit & compile Solidity test with max deps: test/TransferModesCombinations.t.sol (cpu)",
+            "value": 8.123850000000001,
+            "range": "± 0.0035355339059332906",
+            "unit": "s",
+            "extra": "{\"times\":[8.12635,8.12135],\"min\":8.12135,\"max\":8.12635,\"median\":8.123850000000001,\"mean\":8.123850000000001,\"user\":{\"times\":[7.87235,7.86435],\"min\":7.86435,\"max\":7.87235,\"median\":7.8683499999999995,\"mean\":7.8683499999999995},\"system\":{\"times\":[0.254,0.257],\"min\":0.254,\"max\":0.257,\"median\":0.2555,\"mean\":0.2555}}"
+          },
+          {
+            "name": "1inch-swap-vm / edit & compile Solidity contract: src/SwapVM.sol",
+            "value": 163.47425831229998,
+            "range": "± 0.4091192372875998",
+            "unit": "s",
+            "extra": "{\"times\":[163.18496732530005,163.7635492992999],\"min\":163.18496732530005,\"max\":163.7635492992999,\"median\":163.47425831229998,\"mean\":163.47425831229998}"
+          },
+          {
+            "name": "1inch-swap-vm / edit & compile Solidity contract: src/SwapVM.sol (peak RSS)",
+            "value": 3977,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[3977,3977],\"min\":3977,\"max\":3977,\"median\":3977,\"mean\":3977,\"stddev\":0}"
+          },
+          {
+            "name": "1inch-swap-vm / edit & compile Solidity contract: src/SwapVM.sol (cpu)",
+            "value": 164.05984999999998,
+            "range": "± 0.3896158364337991",
+            "unit": "s",
+            "extra": "{\"times\":[163.78435,164.33535],\"min\":163.78435,\"max\":164.33535,\"median\":164.05984999999998,\"mean\":164.05984999999998,\"user\":{\"times\":[162.49335,163.04735],\"min\":162.49335,\"max\":163.04735,\"median\":162.77035,\"mean\":162.77035},\"system\":{\"times\":[1.291,1.288],\"min\":1.288,\"max\":1.291,\"median\":1.2894999999999999,\"mean\":1.2894999999999999}}"
+          },
+          {
+            "name": "1inch-swap-vm / warm compile",
+            "value": 0.3231364378999453,
+            "range": "± 0.0013333905501602186",
+            "unit": "s",
+            "extra": "{\"times\":[0.32219358839995693,0.32407928739993364],\"min\":0.32219358839995693,\"max\":0.32407928739993364,\"median\":0.3231364378999453,\"mean\":0.3231364378999453}"
+          },
+          {
+            "name": "1inch-swap-vm / warm compile (peak RSS)",
+            "value": 213,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[213,213],\"min\":213,\"max\":213,\"median\":213,\"mean\":213,\"stddev\":0}"
+          },
+          {
+            "name": "1inch-swap-vm / warm compile (cpu)",
+            "value": 0.47535000000000005,
+            "range": "± 0.0014142135623730963",
+            "unit": "s",
+            "extra": "{\"times\":[0.47635000000000005,0.47435000000000005],\"min\":0.47435000000000005,\"max\":0.47635000000000005,\"median\":0.47535000000000005,\"mean\":0.47535000000000005,\"user\":{\"times\":[0.38735,0.39335000000000003],\"min\":0.38735,\"max\":0.39335000000000003,\"median\":0.39035000000000003,\"mean\":0.39035000000000003},\"system\":{\"times\":[0.089,0.081],\"min\":0.081,\"max\":0.089,\"median\":0.08499999999999999,\"mean\":0.08499999999999999}}"
+          },
+          {
+            "name": "1inch-swap-vm / test solidity",
+            "value": 1.6019203636499588,
+            "range": "± 0.028094326949850177",
+            "unit": "s",
+            "extra": "{\"times\":[1.5774125338998854,1.6422687139000045,1.591374318899936,1.5966258879000088],\"min\":1.5774125338998854,\"max\":1.6422687139000045,\"median\":1.5940001033999724,\"mean\":1.6019203636499588}"
+          },
+          {
+            "name": "1inch-swap-vm / test solidity (peak RSS)",
+            "value": 898.75,
+            "range": "± 6.994045086119096",
+            "unit": "MB",
+            "extra": "{\"times\":[890,898,900,907],\"min\":890,\"max\":907,\"median\":899,\"mean\":898.75,\"stddev\":6.994045086119096}"
+          },
+          {
+            "name": "1inch-swap-vm / test solidity (cpu)",
+            "value": 6.997,
+            "range": "± 0.047521047968242296",
+            "unit": "s",
+            "extra": "{\"times\":[7.058249999999999,6.99525,6.992249999999999,6.94225],\"min\":6.94225,\"max\":7.058249999999999,\"median\":6.99375,\"mean\":6.997,\"user\":{\"times\":[6.73225,6.72125,6.68725,6.64825],\"min\":6.64825,\"max\":6.73225,\"median\":6.70425,\"mean\":6.69725},\"system\":{\"times\":[0.326,0.274,0.305,0.294],\"min\":0.274,\"max\":0.326,\"median\":0.2995,\"mean\":0.29975}}"
+          },
+          {
+            "name": "1inch-swap-vm / test solidity -vvv",
+            "value": 1.8566025929999304,
+            "range": "± 0.027170221008883028",
+            "unit": "s",
+            "extra": "{\"times\":[1.8516371592498033,1.880348933250003,1.8202885692499693,1.8741357102499459],\"min\":1.8202885692499693,\"max\":1.880348933250003,\"median\":1.8628864347498746,\"mean\":1.8566025929999304}"
+          },
+          {
+            "name": "1inch-swap-vm / test solidity -vvv (peak RSS)",
+            "value": 997,
+            "range": "± 11.69045194450012",
+            "unit": "MB",
+            "extra": "{\"times\":[1009,1000,981,998],\"min\":981,\"max\":1009,\"median\":999,\"mean\":997,\"stddev\":11.69045194450012}"
+          },
+          {
+            "name": "1inch-swap-vm / test solidity -vvv (cpu)",
+            "value": 8.558,
+            "range": "± 0.042469596968497815",
+            "unit": "s",
+            "extra": "{\"times\":[8.5585,8.5565,8.610499999999998,8.506499999999999],\"min\":8.506499999999999,\"max\":8.610499999999998,\"median\":8.557500000000001,\"mean\":8.558,\"user\":{\"times\":[8.2225,8.2515,8.289499999999999,8.228499999999999],\"min\":8.2225,\"max\":8.289499999999999,\"median\":8.239999999999998,\"mean\":8.248},\"system\":{\"times\":[0.336,0.305,0.321,0.278],\"min\":0.278,\"max\":0.336,\"median\":0.313,\"mean\":0.31}}"
+          },
+          {
+            "name": "1inch-swap-vm / test solidity -vvvv",
+            "value": 2.3996264405000023,
+            "range": "± 0.057615664649451476",
+            "unit": "s",
+            "extra": "{\"times\":[2.398012944250053,2.3828352942498516,2.3398911702499374,2.477766353250167],\"min\":2.3398911702499374,\"max\":2.477766353250167,\"median\":2.3904241192499525,\"mean\":2.3996264405000023}"
+          },
+          {
+            "name": "1inch-swap-vm / test solidity -vvvv (peak RSS)",
+            "value": 1649.75,
+            "range": "± 11.786291472158096",
+            "unit": "MB",
+            "extra": "{\"times\":[1646,1649,1638,1666],\"min\":1638,\"max\":1666,\"median\":1647.5,\"mean\":1649.75,\"stddev\":11.786291472158096}"
+          },
+          {
+            "name": "1inch-swap-vm / test solidity -vvvv (cpu)",
+            "value": 10.961549999999999,
+            "range": "± 0.047208756249945256",
+            "unit": "s",
+            "extra": "{\"times\":[10.96955,10.892549999999998,10.99255,10.99155],\"min\":10.892549999999998,\"max\":10.99255,\"median\":10.980550000000001,\"mean\":10.961549999999999,\"user\":{\"times\":[10.525549999999999,10.398549999999998,10.50255,10.47055],\"min\":10.398549999999998,\"max\":10.525549999999999,\"median\":10.48655,\"mean\":10.4743},\"system\":{\"times\":[0.444,0.494,0.49,0.521],\"min\":0.444,\"max\":0.521,\"median\":0.492,\"mean\":0.48724999999999996}}"
+          },
+          {
+            "name": "aave-v4 / cold compile",
+            "value": 110.87125434119989,
+            "range": "± 0.8071424828401679",
+            "unit": "s",
+            "extra": "{\"times\":[110.30051841819986,111.44199026419992],\"min\":110.30051841819986,\"max\":111.44199026419992,\"median\":110.87125434119989,\"mean\":110.87125434119989}"
+          },
+          {
+            "name": "aave-v4 / cold compile (peak RSS)",
+            "value": 5293,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[5293,5293],\"min\":5293,\"max\":5293,\"median\":5293,\"mean\":5293,\"stddev\":0}"
+          },
+          {
+            "name": "aave-v4 / cold compile (cpu)",
+            "value": 116.14420000000001,
+            "range": "± 0.7580184694319708",
+            "unit": "s",
+            "extra": "{\"times\":[115.60820000000001,116.6802],\"min\":115.60820000000001,\"max\":116.6802,\"median\":116.14420000000001,\"mean\":116.14420000000001,\"user\":{\"times\":[113.2442,114.3022],\"min\":113.2442,\"max\":114.3022,\"median\":113.7732,\"mean\":113.7732},\"system\":{\"times\":[2.364,2.378],\"min\":2.364,\"max\":2.378,\"median\":2.371,\"mean\":2.371}}"
+          },
+          {
+            "name": "aave-v4 / edit & compile Solidity test with min deps: tests/unit/WadRayMath.t.sol",
+            "value": 1.5827758691999012,
+            "range": "± 0.007606279763102513",
+            "unit": "s",
+            "extra": "{\"times\":[1.5881543211999931,1.5773974171998095],\"min\":1.5773974171998095,\"max\":1.5881543211999931,\"median\":1.5827758691999012,\"mean\":1.5827758691999012}"
+          },
+          {
+            "name": "aave-v4 / edit & compile Solidity test with min deps: tests/unit/WadRayMath.t.sol (peak RSS)",
+            "value": 392.5,
+            "range": "± 0.7071067811865476",
+            "unit": "MB",
+            "extra": "{\"times\":[392,393],\"min\":392,\"max\":393,\"median\":392.5,\"mean\":392.5,\"stddev\":0.7071067811865476}"
+          },
+          {
+            "name": "aave-v4 / edit & compile Solidity test with min deps: tests/unit/WadRayMath.t.sol (cpu)",
+            "value": 1.8777,
+            "range": "± 0.003535533905932819",
+            "unit": "s",
+            "extra": "{\"times\":[1.8802,1.8752],\"min\":1.8752,\"max\":1.8802,\"median\":1.8777,\"mean\":1.8777,\"user\":{\"times\":[1.6262,1.6182],\"min\":1.6182,\"max\":1.6262,\"median\":1.6222,\"mean\":1.6222},\"system\":{\"times\":[0.254,0.257],\"min\":0.254,\"max\":0.257,\"median\":0.2555,\"mean\":0.2555}}"
+          },
+          {
+            "name": "aave-v4 / edit & compile Solidity test with max deps: tests/unit/Spoke/Liquidations/Spoke.LiquidationCall.t.sol",
+            "value": 19.156923344200024,
+            "range": "± 0.02471064408504171",
+            "unit": "s",
+            "extra": "{\"times\":[19.139450280200002,19.174396408200042],\"min\":19.139450280200002,\"max\":19.174396408200042,\"median\":19.156923344200024,\"mean\":19.156923344200024}"
+          },
+          {
+            "name": "aave-v4 / edit & compile Solidity test with max deps: tests/unit/Spoke/Liquidations/Spoke.LiquidationCall.t.sol (peak RSS)",
+            "value": 1054,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[1054,1054],\"min\":1054,\"max\":1054,\"median\":1054,\"mean\":1054,\"stddev\":0}"
+          },
+          {
+            "name": "aave-v4 / edit & compile Solidity test with max deps: tests/unit/Spoke/Liquidations/Spoke.LiquidationCall.t.sol (cpu)",
+            "value": 19.670699999999997,
+            "range": "± 0.0035355339059320342",
+            "unit": "s",
+            "extra": "{\"times\":[19.673199999999998,19.6682],\"min\":19.6682,\"max\":19.673199999999998,\"median\":19.670699999999997,\"mean\":19.670699999999997,\"user\":{\"times\":[19.039199999999997,19.0322],\"min\":19.0322,\"max\":19.039199999999997,\"median\":19.0357,\"mean\":19.0357},\"system\":{\"times\":[0.634,0.636],\"min\":0.634,\"max\":0.636,\"median\":0.635,\"mean\":0.635}}"
+          },
+          {
+            "name": "aave-v4 / edit & compile Solidity contract: src/libraries/math/MathUtils.sol",
+            "value": 109.08190698870004,
+            "range": "± 0.4147744644844293",
+            "unit": "s",
+            "extra": "{\"times\":[108.78861715220009,109.3751968252],\"min\":108.78861715220009,\"max\":109.3751968252,\"median\":109.08190698870004,\"mean\":109.08190698870004}"
+          },
+          {
+            "name": "aave-v4 / edit & compile Solidity contract: src/libraries/math/MathUtils.sol (peak RSS)",
+            "value": 5129,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[5129,5129],\"min\":5129,\"max\":5129,\"median\":5129,\"mean\":5129,\"stddev\":0}"
+          },
+          {
+            "name": "aave-v4 / edit & compile Solidity contract: src/libraries/math/MathUtils.sol (cpu)",
+            "value": 114.2432,
+            "range": "± 0.6066976182580607",
+            "unit": "s",
+            "extra": "{\"times\":[113.8142,114.6722],\"min\":113.8142,\"max\":114.6722,\"median\":114.2432,\"mean\":114.2432,\"user\":{\"times\":[111.5342,112.3742],\"min\":111.5342,\"max\":112.3742,\"median\":111.9542,\"mean\":111.9542},\"system\":{\"times\":[2.28,2.298],\"min\":2.28,\"max\":2.298,\"median\":2.2889999999999997,\"mean\":2.2889999999999997}}"
+          },
+          {
+            "name": "aave-v4 / warm compile",
+            "value": 0.4448010668998701,
+            "range": "± 0.0010585982483458125",
+            "unit": "s",
+            "extra": "{\"times\":[0.4455496088998276,0.44405252489991254],\"min\":0.44405252489991254,\"max\":0.4455496088998276,\"median\":0.4448010668998701,\"mean\":0.4448010668998701}"
+          },
+          {
+            "name": "aave-v4 / warm compile (peak RSS)",
+            "value": 387,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[387,387],\"min\":387,\"max\":387,\"median\":387,\"mean\":387,\"stddev\":0}"
+          },
+          {
+            "name": "aave-v4 / warm compile (cpu)",
+            "value": 0.6831500000000001,
+            "range": "± 0.006363961030678934",
+            "unit": "s",
+            "extra": "{\"times\":[0.6786500000000001,0.6876500000000001],\"min\":0.6786500000000001,\"max\":0.6876500000000001,\"median\":0.6831500000000001,\"mean\":0.6831500000000001,\"user\":{\"times\":[0.5276500000000001,0.5466500000000001],\"min\":0.5276500000000001,\"max\":0.5466500000000001,\"median\":0.53715,\"mean\":0.53715},\"system\":{\"times\":[0.151,0.141],\"min\":0.141,\"max\":0.151,\"median\":0.146,\"mean\":0.146}}"
+          },
+          {
+            "name": "aave-v4 / test solidity",
+            "value": 18.585085446733313,
+            "range": "± 0.23209206259198828",
+            "unit": "s",
+            "extra": "{\"times\":[18.586758340900158,18.480731386900043,18.737734914899896,18.19792826190018,18.457148430900045,18.19111604890004,18.861632292899863,18.909712427900033,18.477079476900027,18.49545066190008,18.726237573899887,18.402882816899893,18.304032602899802,18.498723309900008,18.712577046899916,18.51289898889987,18.71834966389984,18.436093349899956,18.532019992900175,18.9126860179001,18.469500303899963,19.14924033090016,18.50573659189986,18.765779886899608],\"min\":18.19111604890004,\"max\":19.14924033090016,\"median\":18.509317790399866,\"mean\":18.585085446733313}"
+          },
+          {
+            "name": "aave-v4 / test solidity (peak RSS)",
+            "value": 3097.5416666666665,
+            "range": "± 6.007091220177718",
+            "unit": "MB",
+            "extra": "{\"times\":[3098,3096,3096,3095,3096,3093,3097,3096,3098,3095,3096,3096,3096,3096,3099,3125,3096,3095,3097,3095,3096,3098,3097,3099],\"min\":3093,\"max\":3125,\"median\":3096,\"mean\":3097.5416666666665,\"stddev\":6.007091220177718}"
+          },
+          {
+            "name": "aave-v4 / test solidity (cpu)",
+            "value": 194.80290833333336,
+            "range": "± 1.5800080071114306",
+            "unit": "s",
+            "extra": "{\"times\":[197.97345,196.53845,196.13045000000002,195.14645000000002,195.37245000000001,193.94245,193.72745000000003,192.64145,194.58045,194.63945,195.60645000000002,194.17445,197.04045000000002,193.01345,192.83245000000002,197.02845000000002,195.48445,195.58745000000002,193.31045000000003,192.57845,194.54645000000002,196.65645,192.49545000000003,194.22245],\"min\":192.49545000000003,\"max\":197.97345,\"median\":194.60995000000003,\"mean\":194.80290833333336,\"user\":{\"times\":[196.9675,195.48850000000002,195.11950000000002,194.07750000000001,194.3095,192.9015,192.69750000000002,191.5805,193.56650000000002,193.6055,194.5765,193.1785,196.03050000000002,191.94750000000002,191.72150000000002,195.98950000000002,194.39350000000002,194.5585,192.24050000000003,191.5205,193.51250000000002,195.5475,191.44250000000002,193.1995],\"min\":191.44250000000002,\"max\":196.9675,\"median\":193.586,\"mean\":193.75720833333335},\"system\":{\"times\":[1.00595,1.04995,1.0109499999999998,1.0689499999999998,1.0629499999999998,1.0409499999999998,1.02995,1.0609499999999998,1.01395,1.03395,1.02995,0.99595,1.00995,1.06595,1.1109499999999999,1.0389499999999998,1.0909499999999999,1.0289499999999998,1.06995,1.05795,1.03395,1.1089499999999999,1.0529499999999998,1.0229499999999998],\"min\":0.99595,\"max\":1.1109499999999999,\"median\":1.0399499999999997,\"mean\":1.0456999999999999}}"
+          },
+          {
+            "name": "aave-v4 / test solidity -vvv",
+            "value": 23.836738697166762,
+            "range": "± 0.2852312857568295",
+            "unit": "s",
+            "extra": "{\"times\":[23.96728124000032,23.978286673000014,23.68468179600027,24.399536598999916,23.916776121000225,24.30092537200025,23.947296124000033,23.546024898999768,24.315621789999703,23.552419482000104,23.92157508300005,23.49009764200023,23.67783743000024,23.616514826000135,23.81328511500026,23.75240480099984,23.6393556360001,24.032684591000365,24.322486228000304,23.379456780000055,23.68224349199974,23.578502358999966,23.921103996000184,23.64533065700012],\"min\":23.379456780000055,\"max\":24.399536598999916,\"median\":23.782844958000048,\"mean\":23.836738697166762}"
+          },
+          {
+            "name": "aave-v4 / test solidity -vvv (peak RSS)",
+            "value": 3264.375,
+            "range": "± 33.257640508218756",
+            "unit": "MB",
+            "extra": "{\"times\":[3236,3243,3251,3273,3268,3267,3305,3260,3183,3318,3278,3347,3243,3224,3249,3241,3259,3260,3303,3269,3250,3280,3249,3289],\"min\":3183,\"max\":3347,\"median\":3260,\"mean\":3264.375,\"stddev\":33.257640508218756}"
+          },
+          {
+            "name": "aave-v4 / test solidity -vvv (cpu)",
+            "value": 256.7997666666667,
+            "range": "± 1.637043754339875",
+            "unit": "s",
+            "extra": "{\"times\":[259.34835,254.74534999999997,256.90235,256.24635,257.09735,255.14634999999998,258.43335,258.03535,254.21635,256.71335,255.88934999999998,257.45235,256.70034999999996,255.95835,258.75935,253.36835,258.03235,260.08835,257.22735,256.52135,254.66835,258.24435,256.50635,256.89335],\"min\":253.36835,\"max\":260.08835,\"median\":256.80335,\"mean\":256.7997666666667,\"user\":{\"times\":[258.20535,253.61034999999998,255.73835,255.08935,255.98135,254.01835,257.24135,256.95535,253.07335,255.59735,254.76534999999998,256.28435,255.56935,254.82135,257.63935,252.23035,256.92935,258.86935,256.03935,255.44835,253.53635,257.09535,255.37234999999998,255.76534999999998],\"min\":252.23035,\"max\":258.86935,\"median\":255.66785,\"mean\":255.66151666666659},\"system\":{\"times\":[1.143,1.135,1.164,1.157,1.116,1.128,1.192,1.08,1.143,1.116,1.124,1.168,1.131,1.137,1.12,1.138,1.103,1.219,1.188,1.073,1.132,1.149,1.134,1.128],\"min\":1.073,\"max\":1.219,\"median\":1.1345,\"mean\":1.1382500000000002}}"
+          },
+          {
+            "name": "aave-v4 / test solidity -vvvv",
+            "value": 26.35931374998333,
+            "range": "± 0.29208124978545136",
+            "unit": "s",
+            "extra": "{\"times\":[26.577492638650025,26.14144584265039,26.2911368556499,25.97479531764998,26.094664492650097,25.90493745165006,26.625600888650073,26.642098311649775,27.022599628650255,26.14835377865019,26.160248444649994,26.214340906649966,26.14572757464987,26.824386943650104,26.31418951664972,26.73009663464981,26.514489566649914,26.037039749649956,26.34789120265017,26.50708081264994,26.700054944649942,26.302723927650273,26.30450415064967,26.09763041764977],\"min\":25.90493745165006,\"max\":27.022599628650255,\"median\":26.30361403914997,\"mean\":26.35931374998333}"
+          },
+          {
+            "name": "aave-v4 / test solidity -vvvv (peak RSS)",
+            "value": 6427.666666666667,
+            "range": "± 273.1805688338865",
+            "unit": "MB",
+            "extra": "{\"times\":[6571,6386,6537,5608,6589,6229,6450,6438,6257,6401,6887,6943,6623,6087,6315,6100,6377,6364,6520,6363,6745,6546,6580,6348],\"min\":5608,\"max\":6943,\"median\":6419.5,\"mean\":6427.666666666667,\"stddev\":273.1805688338865}"
+          },
+          {
+            "name": "aave-v4 / test solidity -vvvv (cpu)",
+            "value": 274.12719166666665,
+            "range": "± 1.3497208078184126",
+            "unit": "s",
+            "extra": "{\"times\":[275.0174,275.54540000000003,274.2734,275.8094,274.9124,274.2844,272.95739999999995,275.1384,272.5334,273.37039999999996,273.8444,274.2854,272.86639999999994,274.1784,275.8954,270.9034,273.65139999999997,274.59739999999994,274.72139999999996,271.7774,274.36639999999994,276.7034,274.5814,272.8384],\"min\":270.9034,\"max\":276.7034,\"median\":274.2849,\"mean\":274.12719166666665,\"user\":{\"times\":[273.0084,273.4574,272.2754,273.7394,272.8854,272.2894,270.94239999999996,273.10339999999997,270.3524,271.3694,271.8374,272.26939999999996,270.82939999999996,271.9384,273.8714,268.8744,271.64639999999997,272.68039999999996,272.6844,269.7154,272.31239999999997,274.68739999999997,272.5284,270.80339999999995],\"min\":268.8744,\"max\":274.68739999999997,\"median\":272.2824,\"mean\":272.08756666666665},\"system\":{\"times\":[2.009,2.088,1.998,2.07,2.027,1.995,2.015,2.035,2.181,2.001,2.007,2.016,2.037,2.24,2.024,2.029,2.005,1.917,2.037,2.062,2.054,2.016,2.053,2.035],\"min\":1.917,\"max\":2.24,\"median\":2.028,\"mean\":2.0396250000000005}}"
+          },
+          {
+            "name": "ens-contracts / cold compile",
+            "value": 4.635094192449841,
+            "range": "± 0.031445344029661516",
+            "unit": "s",
+            "extra": "{\"times\":[4.612858976449724,4.657329408449959],\"min\":4.612858976449724,\"max\":4.657329408449959,\"median\":4.635094192449841,\"mean\":4.635094192449841}"
+          },
+          {
+            "name": "ens-contracts / cold compile (peak RSS)",
+            "value": 373.5,
+            "range": "± 13.435028842544403",
+            "unit": "MB",
+            "extra": "{\"times\":[364,383],\"min\":364,\"max\":383,\"median\":373.5,\"mean\":373.5,\"stddev\":13.435028842544403}"
+          },
+          {
+            "name": "ens-contracts / cold compile (cpu)",
+            "value": 5.4887999999999995,
+            "range": "± 0.023334523779155694",
+            "unit": "s",
+            "extra": "{\"times\":[5.4723,5.505299999999999],\"min\":5.4723,\"max\":5.505299999999999,\"median\":5.4887999999999995,\"mean\":5.4887999999999995,\"user\":{\"times\":[5.2162999999999995,5.269299999999999],\"min\":5.2162999999999995,\"max\":5.269299999999999,\"median\":5.242799999999999,\"mean\":5.242799999999999},\"system\":{\"times\":[0.256,0.236],\"min\":0.236,\"max\":0.256,\"median\":0.246,\"mean\":0.246}}"
+          },
+          {
+            "name": "ens-contracts / edit & compile Solidity contract with min deps: contracts/dnssec-oracle/SHA1.sol",
+            "value": 0.5032449714500924,
+            "range": "± 0.0031659037353058794",
+            "unit": "s",
+            "extra": "{\"times\":[0.5010063394502737,0.505483603449911],\"min\":0.5010063394502737,\"max\":0.505483603449911,\"median\":0.5032449714500924,\"mean\":0.5032449714500924}"
+          },
+          {
+            "name": "ens-contracts / edit & compile Solidity contract with min deps: contracts/dnssec-oracle/SHA1.sol (peak RSS)",
+            "value": 287,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[287,287],\"min\":287,\"max\":287,\"median\":287,\"mean\":287,\"stddev\":0}"
+          },
+          {
+            "name": "ens-contracts / edit & compile Solidity contract with min deps: contracts/dnssec-oracle/SHA1.sol (cpu)",
+            "value": 0.6838,
+            "range": "± 0.00777817459305203",
+            "unit": "s",
+            "extra": "{\"times\":[0.6782999999999999,0.6892999999999999],\"min\":0.6782999999999999,\"max\":0.6892999999999999,\"median\":0.6838,\"mean\":0.6838,\"user\":{\"times\":[0.5902999999999999,0.5922999999999999],\"min\":0.5902999999999999,\"max\":0.5922999999999999,\"median\":0.5912999999999999,\"mean\":0.5912999999999999},\"system\":{\"times\":[0.088,0.097],\"min\":0.088,\"max\":0.097,\"median\":0.0925,\"mean\":0.0925}}"
+          },
+          {
+            "name": "ens-contracts / edit & compile Solidity contract with max deps: contracts/resolvers/PublicResolver.sol",
+            "value": 0.7710849579501897,
+            "range": "± 0.012965161336098088",
+            "unit": "s",
+            "extra": "{\"times\":[0.7619172044502571,0.7802527114501223],\"min\":0.7619172044502571,\"max\":0.7802527114501223,\"median\":0.7710849579501897,\"mean\":0.7710849579501897}"
+          },
+          {
+            "name": "ens-contracts / edit & compile Solidity contract with max deps: contracts/resolvers/PublicResolver.sol (peak RSS)",
+            "value": 304,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[304,304],\"min\":304,\"max\":304,\"median\":304,\"mean\":304,\"stddev\":0}"
+          },
+          {
+            "name": "ens-contracts / edit & compile Solidity contract with max deps: contracts/resolvers/PublicResolver.sol (cpu)",
+            "value": 0.9662999999999999,
+            "range": "± 0.016970562748477157",
+            "unit": "s",
+            "extra": "{\"times\":[0.9542999999999999,0.9783],\"min\":0.9542999999999999,\"max\":0.9783,\"median\":0.9662999999999999,\"mean\":0.9662999999999999,\"user\":{\"times\":[0.8322999999999999,0.8713],\"min\":0.8322999999999999,\"max\":0.8713,\"median\":0.8517999999999999,\"mean\":0.8517999999999999},\"system\":{\"times\":[0.122,0.107],\"min\":0.107,\"max\":0.122,\"median\":0.11449999999999999,\"mean\":0.11449999999999999}}"
+          },
+          {
+            "name": "ens-contracts / edit & compile Solidity contract with max deps: contracts/utils/LibMem/LibMem.sol",
+            "value": 3.003163623450231,
+            "range": "± 0.00327939154573023",
+            "unit": "s",
+            "extra": "{\"times\":[3.000844743450079,3.0054825034503825],\"min\":3.000844743450079,\"max\":3.0054825034503825,\"median\":3.003163623450231,\"mean\":3.003163623450231}"
+          },
+          {
+            "name": "ens-contracts / edit & compile Solidity contract with max deps: contracts/utils/LibMem/LibMem.sol (peak RSS)",
+            "value": 373,
+            "range": "± 1.4142135623730951",
+            "unit": "MB",
+            "extra": "{\"times\":[372,374],\"min\":372,\"max\":374,\"median\":373,\"mean\":373,\"stddev\":1.4142135623730951}"
+          },
+          {
+            "name": "ens-contracts / edit & compile Solidity contract with max deps: contracts/utils/LibMem/LibMem.sol (cpu)",
+            "value": 3.8768000000000002,
+            "range": "± 0.007778174593051794",
+            "unit": "s",
+            "extra": "{\"times\":[3.8713,3.8823],\"min\":3.8713,\"max\":3.8823,\"median\":3.8768000000000002,\"mean\":3.8768000000000002,\"user\":{\"times\":[3.6633,3.6913],\"min\":3.6633,\"max\":3.6913,\"median\":3.6773,\"mean\":3.6773},\"system\":{\"times\":[0.208,0.191],\"min\":0.191,\"max\":0.208,\"median\":0.1995,\"mean\":0.1995}}"
+          },
+          {
+            "name": "ens-contracts / warm compile",
+            "value": 0.5257183162498055,
+            "range": "± 0.000676869481258327",
+            "unit": "s",
+            "extra": "{\"times\":[0.5261969352499815,0.5252396972496295],\"min\":0.5252396972496295,\"max\":0.5261969352499815,\"median\":0.5257183162498055,\"mean\":0.5257183162498055}"
+          },
+          {
+            "name": "ens-contracts / warm compile (peak RSS)",
+            "value": 329,
+            "range": "± 4.242640687119285",
+            "unit": "MB",
+            "extra": "{\"times\":[332,326],\"min\":326,\"max\":332,\"median\":329,\"mean\":329,\"stddev\":4.242640687119285}"
+          },
+          {
+            "name": "ens-contracts / warm compile (cpu)",
+            "value": 0.7137499999999999,
+            "range": "± 0.0035355339059327407",
+            "unit": "s",
+            "extra": "{\"times\":[0.7162499999999999,0.7112499999999999],\"min\":0.7112499999999999,\"max\":0.7162499999999999,\"median\":0.7137499999999999,\"mean\":0.7137499999999999,\"user\":{\"times\":[0.5982999999999999,0.6103],\"min\":0.5982999999999999,\"max\":0.6103,\"median\":0.6043,\"mean\":0.6043},\"system\":{\"times\":[0.11795,0.10095000000000001],\"min\":0.10095000000000001,\"max\":0.11795,\"median\":0.10945,\"mean\":0.10945}}"
+          },
+          {
+            "name": "ens-contracts / test vitest",
+            "value": 5.746623094750149,
+            "range": "± 0.014228597812328598",
+            "unit": "s",
+            "extra": "{\"times\":[5.7365619567502755,5.756684232750023],\"min\":5.7365619567502755,\"max\":5.756684232750023,\"median\":5.746623094750149,\"mean\":5.746623094750149}"
+          },
+          {
+            "name": "ens-contracts / test vitest (peak RSS)",
+            "value": 465,
+            "range": "± 1.4142135623730951",
+            "unit": "MB",
+            "extra": "{\"times\":[464,466],\"min\":464,\"max\":466,\"median\":465,\"mean\":465,\"stddev\":1.4142135623730951}"
+          },
+          {
+            "name": "ens-contracts / test vitest (cpu)",
+            "value": 60.41760000000001,
+            "range": "± 0.130107647738328",
+            "unit": "s",
+            "extra": "{\"times\":[60.3256,60.509600000000006],\"min\":60.3256,\"max\":60.509600000000006,\"median\":60.41760000000001,\"mean\":60.41760000000001,\"user\":{\"times\":[53.2546,53.4136],\"min\":53.2546,\"max\":53.4136,\"median\":53.33410000000001,\"mean\":53.33410000000001},\"system\":{\"times\":[7.071,7.096],\"min\":7.071,\"max\":7.096,\"median\":7.0835,\"mean\":7.0835}}"
+          },
+          {
+            "name": "ens-contracts / test vitest -vvv",
+            "value": 5.785758293199888,
+            "range": "± 0.03603787175861937",
+            "unit": "s",
+            "extra": "{\"times\":[5.811240916699939,5.760275669699837],\"min\":5.760275669699837,\"max\":5.811240916699939,\"median\":5.785758293199888,\"mean\":5.785758293199888}"
+          },
+          {
+            "name": "ens-contracts / test vitest -vvv (peak RSS)",
+            "value": 485,
+            "range": "± 19.79898987322333",
+            "unit": "MB",
+            "extra": "{\"times\":[471,499],\"min\":471,\"max\":499,\"median\":485,\"mean\":485,\"stddev\":19.79898987322333}"
+          },
+          {
+            "name": "ens-contracts / test vitest -vvv (cpu)",
+            "value": 61.27055,
+            "range": "± 0.19091883092036502",
+            "unit": "s",
+            "extra": "{\"times\":[61.13555,61.40555],\"min\":61.13555,\"max\":61.40555,\"median\":61.27055,\"mean\":61.27055,\"user\":{\"times\":[53.87055,54.21855],\"min\":53.87055,\"max\":54.21855,\"median\":54.04455,\"mean\":54.04455},\"system\":{\"times\":[7.265,7.187],\"min\":7.187,\"max\":7.265,\"median\":7.226,\"mean\":7.226}}"
+          },
+          {
+            "name": "ens-contracts / test vitest -vvvv",
+            "value": 5.966593756900076,
+            "range": "± 0.026464785797247578",
+            "unit": "s",
+            "extra": "{\"times\":[5.947880327400193,5.985307186399959],\"min\":5.947880327400193,\"max\":5.985307186399959,\"median\":5.966593756900076,\"mean\":5.966593756900076}"
+          },
+          {
+            "name": "ens-contracts / test vitest -vvvv (peak RSS)",
+            "value": 476,
+            "range": "± 4.242640687119285",
+            "unit": "MB",
+            "extra": "{\"times\":[473,479],\"min\":473,\"max\":479,\"median\":476,\"mean\":476,\"stddev\":4.242640687119285}"
+          },
+          {
+            "name": "ens-contracts / test vitest -vvvv (cpu)",
+            "value": 63.3669,
+            "range": "± 0.1308147545195079",
+            "unit": "s",
+            "extra": "{\"times\":[63.27440000000001,63.4594],\"min\":63.27440000000001,\"max\":63.4594,\"median\":63.3669,\"mean\":63.3669,\"user\":{\"times\":[56.071450000000006,56.01545],\"min\":56.01545,\"max\":56.071450000000006,\"median\":56.04345000000001,\"mean\":56.04345000000001},\"system\":{\"times\":[7.20295,7.44395],\"min\":7.20295,\"max\":7.44395,\"median\":7.32345,\"mean\":7.32345}}"
+          },
+          {
+            "name": "ens-contracts-v2 / cold compile",
+            "value": 36.43837491380009,
+            "range": "± 0.13900316418299016",
+            "unit": "s",
+            "extra": "{\"times\":[36.34008483379991,36.536664993800265],\"min\":36.34008483379991,\"max\":36.536664993800265,\"median\":36.43837491380009,\"mean\":36.43837491380009}"
+          },
+          {
+            "name": "ens-contracts-v2 / cold compile (peak RSS)",
+            "value": 2528,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[2528,2528],\"min\":2528,\"max\":2528,\"median\":2528,\"mean\":2528,\"stddev\":0}"
+          },
+          {
+            "name": "ens-contracts-v2 / cold compile (cpu)",
+            "value": 39.5029,
+            "range": "± 0.19304015126392474",
+            "unit": "s",
+            "extra": "{\"times\":[39.3664,39.639399999999995],\"min\":39.3664,\"max\":39.639399999999995,\"median\":39.5029,\"mean\":39.5029,\"user\":{\"times\":[37.7414,37.9734],\"min\":37.7414,\"max\":37.9734,\"median\":37.8574,\"mean\":37.8574},\"system\":{\"times\":[1.625,1.666],\"min\":1.625,\"max\":1.666,\"median\":1.6455,\"mean\":1.6455}}"
+          },
+          {
+            "name": "ens-contracts-v2 / edit & compile Solidity test with min deps: test/unit/utils/LibLabel.t.sol",
+            "value": 3.3045006073003638,
+            "range": "± 0.0036565333114325998",
+            "unit": "s",
+            "extra": "{\"times\":[3.301915047800215,3.307086166800512],\"min\":3.301915047800215,\"max\":3.307086166800512,\"median\":3.3045006073003638,\"mean\":3.3045006073003638}"
+          },
+          {
+            "name": "ens-contracts-v2 / edit & compile Solidity test with min deps: test/unit/utils/LibLabel.t.sol (peak RSS)",
+            "value": 1959.5,
+            "range": "± 3.5355339059327378",
+            "unit": "MB",
+            "extra": "{\"times\":[1962,1957],\"min\":1957,\"max\":1962,\"median\":1959.5,\"mean\":1959.5,\"stddev\":3.5355339059327378}"
+          },
+          {
+            "name": "ens-contracts-v2 / edit & compile Solidity test with min deps: test/unit/utils/LibLabel.t.sol (cpu)",
+            "value": 3.8359,
+            "range": "± 0.003535533905932662",
+            "unit": "s",
+            "extra": "{\"times\":[3.8334,3.8384],\"min\":3.8334,\"max\":3.8384,\"median\":3.8359,\"mean\":3.8359,\"user\":{\"times\":[3.1784,3.1644],\"min\":3.1644,\"max\":3.1784,\"median\":3.1714,\"mean\":3.1714},\"system\":{\"times\":[0.655,0.674],\"min\":0.655,\"max\":0.674,\"median\":0.6645000000000001,\"mean\":0.6645000000000001}}"
+          },
+          {
+            "name": "ens-contracts-v2 / edit & compile Solidity test with max deps: test/unit/migration/LockedMigrationController.t.sol",
+            "value": 11.639706621799897,
+            "range": "± 0.01477434989732645",
+            "unit": "s",
+            "extra": "{\"times\":[11.629259578799875,11.65015366479992],\"min\":11.629259578799875,\"max\":11.65015366479992,\"median\":11.639706621799897,\"mean\":11.639706621799897}"
+          },
+          {
+            "name": "ens-contracts-v2 / edit & compile Solidity test with max deps: test/unit/migration/LockedMigrationController.t.sol (peak RSS)",
+            "value": 2138.5,
+            "range": "± 2.1213203435596424",
+            "unit": "MB",
+            "extra": "{\"times\":[2137,2140],\"min\":2137,\"max\":2140,\"median\":2138.5,\"mean\":2138.5,\"stddev\":2.1213203435596424}"
+          },
+          {
+            "name": "ens-contracts-v2 / edit & compile Solidity test with max deps: test/unit/migration/LockedMigrationController.t.sol (cpu)",
+            "value": 12.3509,
+            "range": "± 0.00777817459305148",
+            "unit": "s",
+            "extra": "{\"times\":[12.3454,12.356399999999999],\"min\":12.3454,\"max\":12.356399999999999,\"median\":12.3509,\"mean\":12.3509,\"user\":{\"times\":[11.4284,11.4104],\"min\":11.4104,\"max\":11.4284,\"median\":11.4194,\"mean\":11.4194},\"system\":{\"times\":[0.917,0.946],\"min\":0.917,\"max\":0.946,\"median\":0.9315,\"mean\":0.9315}}"
+          },
+          {
+            "name": "ens-contracts-v2 / edit & compile Solidity contract: src/registry/interfaces/IRegistry.sol",
+            "value": 26.652581923300215,
+            "range": "± 0.028293137659237418",
+            "unit": "s",
+            "extra": "{\"times\":[26.672588192800106,26.632575653800323],\"min\":26.632575653800323,\"max\":26.672588192800106,\"median\":26.652581923300215,\"mean\":26.652581923300215}"
+          },
+          {
+            "name": "ens-contracts-v2 / edit & compile Solidity contract: src/registry/interfaces/IRegistry.sol (peak RSS)",
+            "value": 3089.5,
+            "range": "± 12.020815280171307",
+            "unit": "MB",
+            "extra": "{\"times\":[3098,3081],\"min\":3081,\"max\":3098,\"median\":3089.5,\"mean\":3089.5,\"stddev\":12.020815280171307}"
+          },
+          {
+            "name": "ens-contracts-v2 / edit & compile Solidity contract: src/registry/interfaces/IRegistry.sol (cpu)",
+            "value": 29.2609,
+            "range": "± 0.07848885271170723",
+            "unit": "s",
+            "extra": "{\"times\":[29.3164,29.2054],\"min\":29.2054,\"max\":29.3164,\"median\":29.2609,\"mean\":29.2609,\"user\":{\"times\":[27.663400000000003,27.5104],\"min\":27.5104,\"max\":27.663400000000003,\"median\":27.5869,\"mean\":27.5869},\"system\":{\"times\":[1.653,1.695],\"min\":1.653,\"max\":1.695,\"median\":1.674,\"mean\":1.674}}"
+          },
+          {
+            "name": "ens-contracts-v2 / warm compile",
+            "value": 2.287340753400046,
+            "range": "± 0.003312800926795844",
+            "unit": "s",
+            "extra": "{\"times\":[2.2849982493999876,2.2896832574001045],\"min\":2.2849982493999876,\"max\":2.2896832574001045,\"median\":2.287340753400046,\"mean\":2.287340753400046}"
+          },
+          {
+            "name": "ens-contracts-v2 / warm compile (peak RSS)",
+            "value": 2891,
+            "range": "± 1.4142135623730951",
+            "unit": "MB",
+            "extra": "{\"times\":[2890,2892],\"min\":2890,\"max\":2892,\"median\":2891,\"mean\":2891,\"stddev\":1.4142135623730951}"
+          },
+          {
+            "name": "ens-contracts-v2 / warm compile (cpu)",
+            "value": 2.9179500000000003,
+            "range": "± 0.002121320343560037",
+            "unit": "s",
+            "extra": "{\"times\":[2.9194500000000003,2.9164499999999998],\"min\":2.9164499999999998,\"max\":2.9194500000000003,\"median\":2.9179500000000003,\"mean\":2.9179500000000003,\"user\":{\"times\":[2.12745,2.11745],\"min\":2.11745,\"max\":2.12745,\"median\":2.1224499999999997,\"mean\":2.1224499999999997},\"system\":{\"times\":[0.792,0.799],\"min\":0.792,\"max\":0.799,\"median\":0.7955000000000001,\"mean\":0.7955000000000001}}"
+          },
+          {
+            "name": "ens-contracts-v2 / test solidity",
+            "value": 0.958850335149956,
+            "range": "± 0.011043311656386884",
+            "unit": "s",
+            "extra": "{\"times\":[0.965863663150114,0.9611028551497729,0.9693877841500798,0.9409977371498244,0.9568996361499885],\"min\":0.9409977371498244,\"max\":0.9693877841500798,\"median\":0.9611028551497729,\"mean\":0.958850335149956}"
+          },
+          {
+            "name": "ens-contracts-v2 / test solidity (peak RSS)",
+            "value": 1006.4,
+            "range": "± 11.013627921806691",
+            "unit": "MB",
+            "extra": "{\"times\":[1000,1017,1019,1002,994],\"min\":994,\"max\":1019,\"median\":1002,\"mean\":1006.4,\"stddev\":11.013627921806691}"
+          },
+          {
+            "name": "ens-contracts-v2 / test solidity (cpu)",
+            "value": 6.20945,
+            "range": "± 0.020748493921246135",
+            "unit": "s",
+            "extra": "{\"times\":[6.205450000000001,6.179450000000001,6.2204500000000005,6.23545,6.20645],\"min\":6.179450000000001,\"max\":6.23545,\"median\":6.20645,\"mean\":6.20945,\"user\":{\"times\":[5.848450000000001,5.832450000000001,5.86345,5.88645,5.85745],\"min\":5.832450000000001,\"max\":5.88645,\"median\":5.85745,\"mean\":5.8576500000000005},\"system\":{\"times\":[0.357,0.347,0.357,0.349,0.349],\"min\":0.347,\"max\":0.357,\"median\":0.349,\"mean\":0.3518}}"
+          },
+          {
+            "name": "ens-contracts-v2 / test solidity -vvv",
+            "value": 1.1269300704999827,
+            "range": "± 0.04891201950430119",
+            "unit": "s",
+            "extra": "{\"times\":[1.0825988335003145,1.1809521654997022,1.1778366114999168,1.0852647755000742,1.107997966499906],\"min\":1.0825988335003145,\"max\":1.1809521654997022,\"median\":1.107997966499906,\"mean\":1.1269300704999827}"
+          },
+          {
+            "name": "ens-contracts-v2 / test solidity -vvv (peak RSS)",
+            "value": 1043.8,
+            "range": "± 20.27806696901852",
+            "unit": "MB",
+            "extra": "{\"times\":[1042,1017,1036,1072,1052],\"min\":1017,\"max\":1072,\"median\":1042,\"mean\":1043.8,\"stddev\":20.27806696901852}"
+          },
+          {
+            "name": "ens-contracts-v2 / test solidity -vvv (cpu)",
+            "value": 7.450450000000001,
+            "range": "± 0.07641334961902885",
+            "unit": "s",
+            "extra": "{\"times\":[7.46745,7.37945,7.362450000000001,7.51145,7.5314499999999995],\"min\":7.362450000000001,\"max\":7.5314499999999995,\"median\":7.46745,\"mean\":7.450450000000001,\"user\":{\"times\":[7.10745,7.024450000000001,7.0104500000000005,7.12145,7.13645],\"min\":7.0104500000000005,\"max\":7.13645,\"median\":7.10745,\"mean\":7.08005},\"system\":{\"times\":[0.36,0.355,0.352,0.39,0.395],\"min\":0.352,\"max\":0.395,\"median\":0.36,\"mean\":0.37039999999999995}}"
+          },
+          {
+            "name": "ens-contracts-v2 / test solidity -vvvv",
+            "value": 1.228984957199823,
+            "range": "± 0.04072884644375744",
+            "unit": "s",
+            "extra": "{\"times\":[1.1822256853998638,1.1884301643999293,1.2657254023998044,1.2636400433996693,1.2449034903998486],\"min\":1.1822256853998638,\"max\":1.2657254023998044,\"median\":1.2449034903998486,\"mean\":1.228984957199823}"
+          },
+          {
+            "name": "ens-contracts-v2 / test solidity -vvvv (peak RSS)",
+            "value": 1123.4,
+            "range": "± 7.334848328356899",
+            "unit": "MB",
+            "extra": "{\"times\":[1122,1120,1128,1133,1114],\"min\":1114,\"max\":1133,\"median\":1122,\"mean\":1123.4,\"stddev\":7.334848328356899}"
+          },
+          {
+            "name": "ens-contracts-v2 / test solidity -vvvv (cpu)",
+            "value": 8.040949999999999,
+            "range": "± 0.0945267158003489",
+            "unit": "s",
+            "extra": "{\"times\":[8.177349999999999,8.09235,7.93835,7.9853499999999995,8.01135],\"min\":7.93835,\"max\":8.177349999999999,\"median\":8.01135,\"mean\":8.040949999999999,\"user\":{\"times\":[7.793349999999999,7.72335,7.54935,7.60535,7.6503499999999995],\"min\":7.54935,\"max\":7.793349999999999,\"median\":7.6503499999999995,\"mean\":7.664349999999999},\"system\":{\"times\":[0.384,0.369,0.389,0.38,0.361],\"min\":0.361,\"max\":0.389,\"median\":0.38,\"mean\":0.37659999999999993}}"
+          },
+          {
+            "name": "ens-contracts-v2 / test vitest",
+            "value": 5.297438742899988,
+            "range": "± 0.02103895394008138",
+            "unit": "s",
+            "extra": "{\"times\":[5.312315529900091,5.282561955899885],\"min\":5.282561955899885,\"max\":5.312315529900091,\"median\":5.297438742899988,\"mean\":5.297438742899988}"
+          },
+          {
+            "name": "ens-contracts-v2 / test vitest (peak RSS)",
+            "value": 1675,
+            "range": "± 2.8284271247461903",
+            "unit": "MB",
+            "extra": "{\"times\":[1677,1673],\"min\":1673,\"max\":1677,\"median\":1675,\"mean\":1675,\"stddev\":2.8284271247461903}"
+          },
+          {
+            "name": "ens-contracts-v2 / test vitest (cpu)",
+            "value": 23.366349999999997,
+            "range": "± 0.03535533905932788",
+            "unit": "s",
+            "extra": "{\"times\":[23.34135,23.39135],\"min\":23.34135,\"max\":23.39135,\"median\":23.366349999999997,\"mean\":23.366349999999997,\"user\":{\"times\":[19.14835,19.13335],\"min\":19.13335,\"max\":19.14835,\"median\":19.14085,\"mean\":19.14085},\"system\":{\"times\":[4.193,4.258],\"min\":4.193,\"max\":4.258,\"median\":4.2255,\"mean\":4.2255}}"
+          },
+          {
+            "name": "ens-verifiable-factory / cold compile",
+            "value": 1.7465810958496992,
+            "range": "± 0.003980715607420974",
+            "unit": "s",
+            "extra": "{\"times\":[1.7493958868496817,1.7437663048497167],\"min\":1.7437663048497167,\"max\":1.7493958868496817,\"median\":1.7465810958496992,\"mean\":1.7465810958496992}"
+          },
+          {
+            "name": "ens-verifiable-factory / cold compile (peak RSS)",
+            "value": 314.5,
+            "range": "± 0.7071067811865476",
+            "unit": "MB",
+            "extra": "{\"times\":[315,314],\"min\":314,\"max\":315,\"median\":314.5,\"mean\":314.5,\"stddev\":0.7071067811865476}"
+          },
+          {
+            "name": "ens-verifiable-factory / cold compile (cpu)",
+            "value": 1.9165,
+            "range": "± 0.008485281374238578",
+            "unit": "s",
+            "extra": "{\"times\":[1.9225,1.9105],\"min\":1.9105,\"max\":1.9225,\"median\":1.9165,\"mean\":1.9165,\"user\":{\"times\":[1.7855,1.7635],\"min\":1.7635,\"max\":1.7855,\"median\":1.7745000000000002,\"mean\":1.7745000000000002},\"system\":{\"times\":[0.137,0.147],\"min\":0.137,\"max\":0.147,\"median\":0.14200000000000002,\"mean\":0.14200000000000002}}"
+          },
+          {
+            "name": "ens-verifiable-factory / edit & compile Solidity test with min deps: test/UUPSProxy.t.sol",
+            "value": 1.4954704688499447,
+            "range": "± 0.003946411028939456",
+            "unit": "s",
+            "extra": "{\"times\":[1.4982610028498573,1.4926799348500324],\"min\":1.4926799348500324,\"max\":1.4982610028498573,\"median\":1.4954704688499447,\"mean\":1.4954704688499447}"
+          },
+          {
+            "name": "ens-verifiable-factory / edit & compile Solidity test with min deps: test/UUPSProxy.t.sol (peak RSS)",
+            "value": 304,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[304,304],\"min\":304,\"max\":304,\"median\":304,\"mean\":304,\"stddev\":0}"
+          },
+          {
+            "name": "ens-verifiable-factory / edit & compile Solidity test with min deps: test/UUPSProxy.t.sol (cpu)",
+            "value": 1.6575,
+            "range": "± 0.01131370849898477",
+            "unit": "s",
+            "extra": "{\"times\":[1.6655,1.6495],\"min\":1.6495,\"max\":1.6655,\"median\":1.6575,\"mean\":1.6575,\"user\":{\"times\":[1.5285,1.5105],\"min\":1.5105,\"max\":1.5285,\"median\":1.5194999999999999,\"mean\":1.5194999999999999},\"system\":{\"times\":[0.137,0.139],\"min\":0.137,\"max\":0.139,\"median\":0.138,\"mean\":0.138}}"
+          },
+          {
+            "name": "ens-verifiable-factory / edit & compile Solidity test with max deps: test/VerifiableFactory.t.sol",
+            "value": 1.5892629163498757,
+            "range": "± 0.004570942587631863",
+            "unit": "s",
+            "extra": "{\"times\":[1.5860307718497468,1.5924950608500046],\"min\":1.5860307718497468,\"max\":1.5924950608500046,\"median\":1.5892629163498757,\"mean\":1.5892629163498757}"
+          },
+          {
+            "name": "ens-verifiable-factory / edit & compile Solidity test with max deps: test/VerifiableFactory.t.sol (peak RSS)",
+            "value": 309,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[309,309],\"min\":309,\"max\":309,\"median\":309,\"mean\":309,\"stddev\":0}"
+          },
+          {
+            "name": "ens-verifiable-factory / edit & compile Solidity test with max deps: test/VerifiableFactory.t.sol (cpu)",
+            "value": 1.7349999999999999,
+            "range": "± 0.004949747468305759",
+            "unit": "s",
+            "extra": "{\"times\":[1.7315,1.7385],\"min\":1.7315,\"max\":1.7385,\"median\":1.7349999999999999,\"mean\":1.7349999999999999,\"user\":{\"times\":[1.5755000000000001,1.5885],\"min\":1.5755000000000001,\"max\":1.5885,\"median\":1.582,\"mean\":1.582},\"system\":{\"times\":[0.156,0.15],\"min\":0.15,\"max\":0.156,\"median\":0.153,\"mean\":0.153}}"
+          },
+          {
+            "name": "ens-verifiable-factory / edit & compile Solidity contract: src/VerifiableFactory.sol",
+            "value": 1.5913918723499636,
+            "range": "± 0.006511517952386212",
+            "unit": "s",
+            "extra": "{\"times\":[1.5959962108499137,1.5867875338500133],\"min\":1.5867875338500133,\"max\":1.5959962108499137,\"median\":1.5913918723499636,\"mean\":1.5913918723499636}"
+          },
+          {
+            "name": "ens-verifiable-factory / edit & compile Solidity contract: src/VerifiableFactory.sol (peak RSS)",
+            "value": 309,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[309,309],\"min\":309,\"max\":309,\"median\":309,\"mean\":309,\"stddev\":0}"
+          },
+          {
+            "name": "ens-verifiable-factory / edit & compile Solidity contract: src/VerifiableFactory.sol (cpu)",
+            "value": 1.7530000000000001,
+            "range": "± 0.010606601717797986",
+            "unit": "s",
+            "extra": "{\"times\":[1.7455000000000003,1.7605],\"min\":1.7455000000000003,\"max\":1.7605,\"median\":1.7530000000000001,\"mean\":1.7530000000000001,\"user\":{\"times\":[1.6175000000000002,1.6045],\"min\":1.6045,\"max\":1.6175000000000002,\"median\":1.6110000000000002,\"mean\":1.6110000000000002},\"system\":{\"times\":[0.128,0.156],\"min\":0.128,\"max\":0.156,\"median\":0.14200000000000002,\"mean\":0.14200000000000002}}"
+          },
+          {
+            "name": "ens-verifiable-factory / warm compile",
+            "value": 0.23838496474977583,
+            "range": "± 0.0012232848321985172",
+            "unit": "s",
+            "extra": "{\"times\":[0.23751997174960562,0.23924995774994606],\"min\":0.23751997174960562,\"max\":0.23924995774994606,\"median\":0.23838496474977583,\"mean\":0.23838496474977583}"
+          },
+          {
+            "name": "ens-verifiable-factory / warm compile (peak RSS)",
+            "value": 115,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[115,115],\"min\":115,\"max\":115,\"median\":115,\"mean\":115,\"stddev\":0}"
+          },
+          {
+            "name": "ens-verifiable-factory / warm compile (cpu)",
+            "value": 0.31725000000000003,
+            "range": "± 0.0014142135623730963",
+            "unit": "s",
+            "extra": "{\"times\":[0.31825000000000003,0.31625000000000003],\"min\":0.31625000000000003,\"max\":0.31825000000000003,\"median\":0.31725000000000003,\"mean\":0.31725000000000003,\"user\":{\"times\":[0.27630000000000005,0.28030000000000005],\"min\":0.27630000000000005,\"max\":0.28030000000000005,\"median\":0.27830000000000005,\"mean\":0.27830000000000005},\"system\":{\"times\":[0.04195,0.035949999999999996],\"min\":0.035949999999999996,\"max\":0.04195,\"median\":0.03895,\"mean\":0.03895}}"
+          },
+          {
+            "name": "ens-verifiable-factory / test solidity",
+            "value": 0.25492956644997466,
+            "range": "± 0.0002729212971833863",
+            "unit": "s",
+            "extra": "{\"times\":[0.25473658195000604,0.25512255094994324],\"min\":0.25473658195000604,\"max\":0.25512255094994324,\"median\":0.25492956644997466,\"mean\":0.25492956644997466}"
+          },
+          {
+            "name": "ens-verifiable-factory / test solidity (peak RSS)",
+            "value": 254,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[254,254],\"min\":254,\"max\":254,\"median\":254,\"mean\":254,\"stddev\":0}"
+          },
+          {
+            "name": "ens-verifiable-factory / test solidity (cpu)",
+            "value": 0.39435,
+            "range": "± 0.007071067811865481",
+            "unit": "s",
+            "extra": "{\"times\":[0.39935,0.38935],\"min\":0.38935,\"max\":0.39935,\"median\":0.39435,\"mean\":0.39435,\"user\":{\"times\":[0.30035,0.30035],\"min\":0.30035,\"max\":0.30035,\"median\":0.30035,\"mean\":0.30035},\"system\":{\"times\":[0.099,0.089],\"min\":0.089,\"max\":0.099,\"median\":0.094,\"mean\":0.094}}"
+          },
+          {
+            "name": "ens-verifiable-factory / test solidity -vvv",
+            "value": 0.25555511479999404,
+            "range": "± 0.0041455386622752605",
+            "unit": "s",
+            "extra": "{\"times\":[0.2526237763002282,0.2584864532997599],\"min\":0.2526237763002282,\"max\":0.2584864532997599,\"median\":0.25555511479999404,\"mean\":0.25555511479999404}"
+          },
+          {
+            "name": "ens-verifiable-factory / test solidity -vvv (peak RSS)",
+            "value": 261,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[261,261],\"min\":261,\"max\":261,\"median\":261,\"mean\":261,\"stddev\":0}"
+          },
+          {
+            "name": "ens-verifiable-factory / test solidity -vvv (cpu)",
+            "value": 0.4028,
+            "range": "± 0.0007071067811865482",
+            "unit": "s",
+            "extra": "{\"times\":[0.4033,0.4023],\"min\":0.4023,\"max\":0.4033,\"median\":0.4028,\"mean\":0.4028,\"user\":{\"times\":[0.3143,0.3053],\"min\":0.3053,\"max\":0.3143,\"median\":0.3098,\"mean\":0.3098},\"system\":{\"times\":[0.089,0.097],\"min\":0.089,\"max\":0.097,\"median\":0.093,\"mean\":0.093}}"
+          },
+          {
+            "name": "ens-verifiable-factory / test solidity -vvvv",
+            "value": 0.2617945381999947,
+            "range": "± 0.0019420291761711953",
+            "unit": "s",
+            "extra": "{\"times\":[0.2631677601997275,0.26042131620026193],\"min\":0.26042131620026193,\"max\":0.2631677601997275,\"median\":0.2617945381999947,\"mean\":0.2617945381999947}"
+          },
+          {
+            "name": "ens-verifiable-factory / test solidity -vvvv (peak RSS)",
+            "value": 263.5,
+            "range": "± 2.1213203435596424",
+            "unit": "MB",
+            "extra": "{\"times\":[265,262],\"min\":262,\"max\":265,\"median\":263.5,\"mean\":263.5,\"stddev\":2.1213203435596424}"
+          },
+          {
+            "name": "ens-verifiable-factory / test solidity -vvvv (cpu)",
+            "value": 0.40785000000000005,
+            "range": "± 0.002121320343559605",
+            "unit": "s",
+            "extra": "{\"times\":[0.40935,0.40635000000000004],\"min\":0.40635000000000004,\"max\":0.40935,\"median\":0.40785000000000005,\"mean\":0.40785000000000005,\"user\":{\"times\":[0.31535,0.32135],\"min\":0.31535,\"max\":0.32135,\"median\":0.31835,\"mean\":0.31835},\"system\":{\"times\":[0.094,0.085],\"min\":0.085,\"max\":0.094,\"median\":0.0895,\"mean\":0.0895}}"
+          },
+          {
+            "name": "lidofinance-core / cold compile",
+            "value": 56.07821696755001,
+            "range": "± 0.15252189820503503",
+            "unit": "s",
+            "extra": "{\"times\":[56.18606623605024,55.97036769904979],\"min\":55.97036769904979,\"max\":56.18606623605024,\"median\":56.07821696755001,\"mean\":56.07821696755001}"
+          },
+          {
+            "name": "lidofinance-core / cold compile (peak RSS)",
+            "value": 2089,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[2089,2089],\"min\":2089,\"max\":2089,\"median\":2089,\"mean\":2089,\"stddev\":0}"
+          },
+          {
+            "name": "lidofinance-core / cold compile (cpu)",
+            "value": 77.03739999999999,
+            "range": "± 0.12869343417596324",
+            "unit": "s",
+            "extra": "{\"times\":[77.1284,76.94639999999998],\"min\":76.94639999999998,\"max\":77.1284,\"median\":77.03739999999999,\"mean\":77.03739999999999,\"user\":{\"times\":[75.9024,75.72139999999999],\"min\":75.72139999999999,\"max\":75.9024,\"median\":75.8119,\"mean\":75.8119},\"system\":{\"times\":[1.226,1.225],\"min\":1.225,\"max\":1.226,\"median\":1.2255,\"mean\":1.2255}}"
+          },
+          {
+            "name": "lidofinance-core / edit & compile Solidity test with min deps: test/common/math256.t.sol",
+            "value": 6.851491592049971,
+            "range": "± 0.024974868676050036",
+            "unit": "s",
+            "extra": "{\"times\":[6.86915149105005,6.833831693049893],\"min\":6.833831693049893,\"max\":6.86915149105005,\"median\":6.851491592049971,\"mean\":6.851491592049971}"
+          },
+          {
+            "name": "lidofinance-core / edit & compile Solidity test with min deps: test/common/math256.t.sol (peak RSS)",
+            "value": 384.5,
+            "range": "± 2.1213203435596424",
+            "unit": "MB",
+            "extra": "{\"times\":[383,386],\"min\":383,\"max\":386,\"median\":384.5,\"mean\":384.5,\"stddev\":2.1213203435596424}"
+          },
+          {
+            "name": "lidofinance-core / edit & compile Solidity test with min deps: test/common/math256.t.sol (cpu)",
+            "value": 8.3974,
+            "range": "± 0.018384776310850094",
+            "unit": "s",
+            "extra": "{\"times\":[8.4104,8.3844],\"min\":8.3844,\"max\":8.4104,\"median\":8.3974,\"mean\":8.3974,\"user\":{\"times\":[8.0094,8.0144],\"min\":8.0094,\"max\":8.0144,\"median\":8.0119,\"mean\":8.0119},\"system\":{\"times\":[0.401,0.37],\"min\":0.37,\"max\":0.401,\"median\":0.3855,\"mean\":0.3855}}"
+          },
+          {
+            "name": "lidofinance-core / edit & compile Solidity test with max deps: test/common/lib/BLS.t.sol",
+            "value": 9.506459263549791,
+            "range": "± 0.052420100451828607",
+            "unit": "s",
+            "extra": "{\"times\":[9.54352587204976,9.469392655049823],\"min\":9.469392655049823,\"max\":9.54352587204976,\"median\":9.506459263549791,\"mean\":9.506459263549791}"
+          },
+          {
+            "name": "lidofinance-core / edit & compile Solidity test with max deps: test/common/lib/BLS.t.sol (peak RSS)",
+            "value": 455,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[455,455],\"min\":455,\"max\":455,\"median\":455,\"mean\":455,\"stddev\":0}"
+          },
+          {
+            "name": "lidofinance-core / edit & compile Solidity test with max deps: test/common/lib/BLS.t.sol (cpu)",
+            "value": 11.017399999999999,
+            "range": "± 0.05656854249492385",
+            "unit": "s",
+            "extra": "{\"times\":[11.0574,10.9774],\"min\":10.9774,\"max\":11.0574,\"median\":11.017399999999999,\"mean\":11.017399999999999,\"user\":{\"times\":[10.6304,10.526399999999999],\"min\":10.526399999999999,\"max\":10.6304,\"median\":10.578399999999998,\"mean\":10.578399999999998},\"system\":{\"times\":[0.427,0.451],\"min\":0.427,\"max\":0.451,\"median\":0.439,\"mean\":0.439}}"
+          },
+          {
+            "name": "lidofinance-core / edit & compile Solidity contract: contracts/common/lib/Math256.sol",
+            "value": 36.36322991154985,
+            "range": "± 0.08511699802816858",
+            "unit": "s",
+            "extra": "{\"times\":[36.423416718049815,36.303043105049895],\"min\":36.303043105049895,\"max\":36.423416718049815,\"median\":36.36322991154985,\"mean\":36.36322991154985}"
+          },
+          {
+            "name": "lidofinance-core / edit & compile Solidity contract: contracts/common/lib/Math256.sol (peak RSS)",
+            "value": 1330,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[1330,1330],\"min\":1330,\"max\":1330,\"median\":1330,\"mean\":1330,\"stddev\":0}"
+          },
+          {
+            "name": "lidofinance-core / edit & compile Solidity contract: contracts/common/lib/Math256.sol (cpu)",
+            "value": 51.224900000000005,
+            "range": "± 0.17465537495307212",
+            "unit": "s",
+            "extra": "{\"times\":[51.3484,51.101400000000005],\"min\":51.101400000000005,\"max\":51.3484,\"median\":51.224900000000005,\"mean\":51.224900000000005,\"user\":{\"times\":[50.3574,50.1424],\"min\":50.1424,\"max\":50.3574,\"median\":50.2499,\"mean\":50.2499},\"system\":{\"times\":[0.991,0.959],\"min\":0.959,\"max\":0.991,\"median\":0.975,\"mean\":0.975}}"
+          },
+          {
+            "name": "lidofinance-core / warm compile",
+            "value": 4.19244436149986,
+            "range": "± 0.01318915508651215",
+            "unit": "s",
+            "extra": "{\"times\":[4.1831182205000665,4.201770502499654],\"min\":4.1831182205000665,\"max\":4.201770502499654,\"median\":4.19244436149986,\"mean\":4.19244436149986}"
+          },
+          {
+            "name": "lidofinance-core / warm compile (peak RSS)",
+            "value": 379.5,
+            "range": "± 0.7071067811865476",
+            "unit": "MB",
+            "extra": "{\"times\":[379,380],\"min\":379,\"max\":380,\"median\":379.5,\"mean\":379.5,\"stddev\":0.7071067811865476}"
+          },
+          {
+            "name": "lidofinance-core / warm compile (cpu)",
+            "value": 5.621,
+            "range": "± 0.03606244584051403",
+            "unit": "s",
+            "extra": "{\"times\":[5.5955,5.6465000000000005],\"min\":5.5955,\"max\":5.6465000000000005,\"median\":5.621,\"mean\":5.621,\"user\":{\"times\":[5.3185,5.3885000000000005],\"min\":5.3185,\"max\":5.3885000000000005,\"median\":5.3535,\"mean\":5.3535},\"system\":{\"times\":[0.277,0.258],\"min\":0.258,\"max\":0.277,\"median\":0.2675,\"mean\":0.2675}}"
+          },
+          {
+            "name": "lidofinance-core / test mocha",
+            "value": 9.53344212220004,
+            "range": "± 0.063020662063608",
+            "unit": "s",
+            "extra": "{\"times\":[9.578004459700082,9.488879784699996],\"min\":9.488879784699996,\"max\":9.578004459700082,\"median\":9.53344212220004,\"mean\":9.53344212220004}"
+          },
+          {
+            "name": "lidofinance-core / test mocha (peak RSS)",
+            "value": 970,
+            "range": "± 8.48528137423857",
+            "unit": "MB",
+            "extra": "{\"times\":[964,976],\"min\":964,\"max\":976,\"median\":970,\"mean\":970,\"stddev\":8.48528137423857}"
+          },
+          {
+            "name": "lidofinance-core / test mocha (cpu)",
+            "value": 88.67135,
+            "range": "± 0.47234732983261823",
+            "unit": "s",
+            "extra": "{\"times\":[88.33735,89.00535],\"min\":88.33735,\"max\":89.00535,\"median\":88.67135,\"mean\":88.67135,\"user\":{\"times\":[83.13335000000001,83.72535],\"min\":83.13335000000001,\"max\":83.72535,\"median\":83.42935,\"mean\":83.42935},\"system\":{\"times\":[5.204,5.28],\"min\":5.204,\"max\":5.28,\"median\":5.242,\"mean\":5.242}}"
+          },
+          {
+            "name": "lidofinance-core / test mocha -vvv",
+            "value": 9.62008107605006,
+            "range": "± 0.02439878666025365",
+            "unit": "s",
+            "extra": "{\"times\":[9.602828528549871,9.63733362355025],\"min\":9.602828528549871,\"max\":9.63733362355025,\"median\":9.62008107605006,\"mean\":9.62008107605006}"
+          },
+          {
+            "name": "lidofinance-core / test mocha -vvv (peak RSS)",
+            "value": 967,
+            "range": "± 2.8284271247461903",
+            "unit": "MB",
+            "extra": "{\"times\":[969,965],\"min\":965,\"max\":969,\"median\":967,\"mean\":967,\"stddev\":2.8284271247461903}"
+          },
+          {
+            "name": "lidofinance-core / test mocha -vvv (cpu)",
+            "value": 90.04445,
+            "range": "± 0.3125411972844591",
+            "unit": "s",
+            "extra": "{\"times\":[89.82345,90.26545],\"min\":89.82345,\"max\":90.26545,\"median\":90.04445,\"mean\":90.04445,\"user\":{\"times\":[84.50545,84.80345],\"min\":84.50545,\"max\":84.80345,\"median\":84.65445,\"mean\":84.65445},\"system\":{\"times\":[5.318,5.462],\"min\":5.318,\"max\":5.462,\"median\":5.39,\"mean\":5.39}}"
+          },
+          {
+            "name": "lidofinance-core / test mocha -vvvv",
+            "value": 10.402610756183206,
+            "range": "± 0.04084939250575807",
+            "unit": "s",
+            "extra": "{\"times\":[10.356158222849643,10.418745162849943,10.43292888285003],\"min\":10.356158222849643,\"max\":10.43292888285003,\"median\":10.418745162849943,\"mean\":10.402610756183206}"
+          },
+          {
+            "name": "lidofinance-core / test mocha -vvvv (peak RSS)",
+            "value": 954.6666666666666,
+            "range": "± 21.385353243127252",
+            "unit": "MB",
+            "extra": "{\"times\":[930,966,968],\"min\":930,\"max\":968,\"median\":966,\"mean\":954.6666666666666,\"stddev\":21.385353243127252}"
+          },
+          {
+            "name": "lidofinance-core / test mocha -vvvv (cpu)",
+            "value": 96.45978333333333,
+            "range": "± 0.6461736092826272",
+            "unit": "s",
+            "extra": "{\"times\":[95.77544999999999,96.54445,97.05945],\"min\":95.77544999999999,\"max\":97.05945,\"median\":96.54445,\"mean\":96.45978333333333,\"user\":{\"times\":[90.12145,90.93645,91.50744999999999],\"min\":90.12145,\"max\":91.50744999999999,\"median\":90.93645,\"mean\":90.85511666666666},\"system\":{\"times\":[5.654,5.608,5.552],\"min\":5.552,\"max\":5.654,\"median\":5.608,\"mean\":5.604666666666667}}"
+          },
+          {
+            "name": "lidofinance-dual-governance / cold compile",
+            "value": 30.491197106999927,
+            "range": "± 0.14224101744777767",
+            "unit": "s",
+            "extra": "{\"times\":[30.591776695000124,30.39061751899973],\"min\":30.39061751899973,\"max\":30.591776695000124,\"median\":30.491197106999927,\"mean\":30.491197106999927}"
+          },
+          {
+            "name": "lidofinance-dual-governance / cold compile (peak RSS)",
+            "value": 2396,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[2396,2396],\"min\":2396,\"max\":2396,\"median\":2396,\"mean\":2396,\"stddev\":0}"
+          },
+          {
+            "name": "lidofinance-dual-governance / cold compile (cpu)",
+            "value": 31.01195,
+            "range": "± 0.12940054095713557",
+            "unit": "s",
+            "extra": "{\"times\":[31.10345,30.920450000000002],\"min\":30.920450000000002,\"max\":31.10345,\"median\":31.01195,\"mean\":31.01195,\"user\":{\"times\":[30.30745,30.10845],\"min\":30.10845,\"max\":30.30745,\"median\":30.20795,\"mean\":30.20795},\"system\":{\"times\":[0.796,0.812],\"min\":0.796,\"max\":0.812,\"median\":0.804,\"mean\":0.804}}"
+          },
+          {
+            "name": "lidofinance-dual-governance / edit & compile Solidity test with min deps: test/unit/scripts/launch/TimeConstraints.t.sol",
+            "value": 1.599815765500185,
+            "range": "± 0.009680170919376462",
+            "unit": "s",
+            "extra": "{\"times\":[1.606660680000321,1.592970851000049],\"min\":1.592970851000049,\"max\":1.606660680000321,\"median\":1.599815765500185,\"mean\":1.599815765500185}"
+          },
+          {
+            "name": "lidofinance-dual-governance / edit & compile Solidity test with min deps: test/unit/scripts/launch/TimeConstraints.t.sol (peak RSS)",
+            "value": 301,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[301,301],\"min\":301,\"max\":301,\"median\":301,\"mean\":301,\"stddev\":0}"
+          },
+          {
+            "name": "lidofinance-dual-governance / edit & compile Solidity test with min deps: test/unit/scripts/launch/TimeConstraints.t.sol (cpu)",
+            "value": 1.81795,
+            "range": "± 0.021920310216783073",
+            "unit": "s",
+            "extra": "{\"times\":[1.83345,1.8024499999999999],\"min\":1.8024499999999999,\"max\":1.83345,\"median\":1.81795,\"mean\":1.81795,\"user\":{\"times\":[1.66245,1.63645],\"min\":1.63645,\"max\":1.66245,\"median\":1.6494499999999999,\"mean\":1.6494499999999999},\"system\":{\"times\":[0.171,0.166],\"min\":0.166,\"max\":0.171,\"median\":0.1685,\"mean\":0.1685}}"
+          },
+          {
+            "name": "lidofinance-dual-governance / edit & compile Solidity test with max deps: test/scenario/mainnet-launch.t.sol",
+            "value": 4.167730079000001,
+            "range": "± 0.014690933924558669",
+            "unit": "s",
+            "extra": "{\"times\":[4.157342019999982,4.17811813800002],\"min\":4.157342019999982,\"max\":4.17811813800002,\"median\":4.167730079000001,\"mean\":4.167730079000001}"
+          },
+          {
+            "name": "lidofinance-dual-governance / edit & compile Solidity test with max deps: test/scenario/mainnet-launch.t.sol (peak RSS)",
+            "value": 522.5,
+            "range": "± 0.7071067811865476",
+            "unit": "MB",
+            "extra": "{\"times\":[522,523],\"min\":522,\"max\":523,\"median\":522.5,\"mean\":522.5,\"stddev\":0.7071067811865476}"
+          },
+          {
+            "name": "lidofinance-dual-governance / edit & compile Solidity test with max deps: test/scenario/mainnet-launch.t.sol (cpu)",
+            "value": 4.420450000000001,
+            "range": "± 0.015556349186103588",
+            "unit": "s",
+            "extra": "{\"times\":[4.4094500000000005,4.43145],\"min\":4.4094500000000005,\"max\":4.43145,\"median\":4.420450000000001,\"mean\":4.420450000000001,\"user\":{\"times\":[4.178450000000001,4.17445],\"min\":4.17445,\"max\":4.178450000000001,\"median\":4.176450000000001,\"mean\":4.176450000000001},\"system\":{\"times\":[0.231,0.257],\"min\":0.231,\"max\":0.257,\"median\":0.244,\"mean\":0.244}}"
+          },
+          {
+            "name": "lidofinance-dual-governance / edit & compile Solidity contract: contracts/types/Timestamp.sol",
+            "value": 30.061097420000124,
+            "range": "± 0.07979812455675055",
+            "unit": "s",
+            "extra": "{\"times\":[30.004671625000075,30.11752321500017],\"min\":30.004671625000075,\"max\":30.11752321500017,\"median\":30.061097420000124,\"mean\":30.061097420000124}"
+          },
+          {
+            "name": "lidofinance-dual-governance / edit & compile Solidity contract: contracts/types/Timestamp.sol (peak RSS)",
+            "value": 2360,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[2360,2360],\"min\":2360,\"max\":2360,\"median\":2360,\"mean\":2360,\"stddev\":0}"
+          },
+          {
+            "name": "lidofinance-dual-governance / edit & compile Solidity contract: contracts/types/Timestamp.sol (cpu)",
+            "value": 30.56545,
+            "range": "± 0.08061017305526445",
+            "unit": "s",
+            "extra": "{\"times\":[30.50845,30.622449999999997],\"min\":30.50845,\"max\":30.622449999999997,\"median\":30.56545,\"mean\":30.56545,\"user\":{\"times\":[29.68345,29.78045],\"min\":29.68345,\"max\":29.78045,\"median\":29.731949999999998,\"mean\":29.731949999999998},\"system\":{\"times\":[0.825,0.842],\"min\":0.825,\"max\":0.842,\"median\":0.8334999999999999,\"mean\":0.8334999999999999}}"
+          },
+          {
+            "name": "lidofinance-dual-governance / warm compile",
+            "value": 0.3028157490000594,
+            "range": "± 0.0028212860534818952",
+            "unit": "s",
+            "extra": "{\"times\":[0.3048106995001435,0.30082079849997534],\"min\":0.30082079849997534,\"max\":0.3048106995001435,\"median\":0.3028157490000594,\"mean\":0.3028157490000594}"
+          },
+          {
+            "name": "lidofinance-dual-governance / warm compile (peak RSS)",
+            "value": 192,
+            "range": "± 7.0710678118654755",
+            "unit": "MB",
+            "extra": "{\"times\":[187,197],\"min\":187,\"max\":197,\"median\":192,\"mean\":192,\"stddev\":7.0710678118654755}"
+          },
+          {
+            "name": "lidofinance-dual-governance / warm compile (cpu)",
+            "value": 0.4334,
+            "range": "± 0.004242640687119289",
+            "unit": "s",
+            "extra": "{\"times\":[0.4364,0.4304],\"min\":0.4304,\"max\":0.4364,\"median\":0.4334,\"mean\":0.4334,\"user\":{\"times\":[0.3614,0.3654],\"min\":0.3614,\"max\":0.3654,\"median\":0.3634,\"mean\":0.3634},\"system\":{\"times\":[0.075,0.065],\"min\":0.065,\"max\":0.075,\"median\":0.07,\"mean\":0.07}}"
+          },
+          {
+            "name": "lidofinance-dual-governance / test solidity",
+            "value": 1.8994055807000025,
+            "range": "± 0.035578500312427055",
+            "unit": "s",
+            "extra": "{\"times\":[1.8780936806999147,1.9173266977002845,1.9674750477002003,1.9520288517001085,1.9190892587002366,1.9419849206997082,1.8801458137003706,1.865090105699934,1.8994055807000025,1.84091558570005,1.9164445467000828,1.8795830426999367,1.8905371376998723,1.9238309127000162,1.8653811226995662],\"min\":1.84091558570005,\"max\":1.9674750477002003,\"median\":1.8994055807000025,\"mean\":1.9024888203666857}"
+          },
+          {
+            "name": "lidofinance-dual-governance / test solidity (peak RSS)",
+            "value": 897.2666666666667,
+            "range": "± 22.19867005883353",
+            "unit": "MB",
+            "extra": "{\"times\":[872,848,884,906,918,876,930,920,908,916,905,879,888,899,910],\"min\":848,\"max\":930,\"median\":905,\"mean\":897.2666666666667,\"stddev\":22.19867005883353}"
+          },
+          {
+            "name": "lidofinance-dual-governance / test solidity (cpu)",
+            "value": 16.330949999999998,
+            "range": "± 0.2840520073105326",
+            "unit": "s",
+            "extra": "{\"times\":[16.04855,16.388550000000002,16.00355,16.08755,16.16755,16.13555,16.32655,16.67355,16.09755,17.07555,16.43255,16.56955,16.386549999999996,16.20055,16.370549999999998],\"min\":16.00355,\"max\":17.07555,\"median\":16.32655,\"mean\":16.330949999999998,\"user\":{\"times\":[15.79955,16.09955,15.74555,15.83555,15.89555,15.87955,16.05555,16.41255,15.82855,16.79155,16.16755,16.31755,16.146549999999998,15.92755,16.13255],\"min\":15.74555,\"max\":16.79155,\"median\":16.05555,\"mean\":16.069016666666666},\"system\":{\"times\":[0.249,0.289,0.258,0.252,0.272,0.256,0.271,0.261,0.269,0.284,0.265,0.252,0.24,0.273,0.238],\"min\":0.238,\"max\":0.289,\"median\":0.261,\"mean\":0.26193333333333335}}"
+          },
+          {
+            "name": "lidofinance-dual-governance / test solidity -vvv",
+            "value": 2.3203422486003253,
+            "range": "± 0.05321837282037027",
+            "unit": "s",
+            "extra": "{\"times\":[2.3030610575996104,2.3623319515999173,2.3203422486003253,2.439620510599925,2.38909643960034,2.347030170600279,2.425231965599931,2.2796135135999647,2.3311855486001587,2.3194012445997214,2.288206094600144,2.3119491446003084,2.388994426600053,2.300111227600253,2.2611709985997295],\"min\":2.2611709985997295,\"max\":2.439620510599925,\"median\":2.3203422486003253,\"mean\":2.3378231028667114}"
+          },
+          {
+            "name": "lidofinance-dual-governance / test solidity -vvv (peak RSS)",
+            "value": 965.0666666666667,
+            "range": "± 26.203780170771072",
+            "unit": "MB",
+            "extra": "{\"times\":[992,993,972,1010,976,977,944,941,944,928,958,927,956,957,1001],\"min\":927,\"max\":1010,\"median\":958,\"mean\":965.0666666666667,\"stddev\":26.203780170771072}"
+          },
+          {
+            "name": "lidofinance-dual-governance / test solidity -vvv (cpu)",
+            "value": 20.894183333333334,
+            "range": "± 0.34269321279424036",
+            "unit": "s",
+            "extra": "{\"times\":[20.74025,20.99625,20.77425,20.841250000000002,21.219250000000002,20.648249999999997,21.20525,21.28325,20.22625,20.480249999999998,21.07625,20.42825,21.19725,20.936249999999998,21.36025],\"min\":20.22625,\"max\":21.36025,\"median\":20.936249999999998,\"mean\":20.894183333333334,\"user\":{\"times\":[20.48425,20.69925,20.52125,20.56725,20.92425,20.39625,20.93725,21.01825,19.97825,20.22825,20.81325,20.16225,20.90825,20.64925,21.08325],\"min\":19.97825,\"max\":21.08325,\"median\":20.64925,\"mean\":20.624716666666664},\"system\":{\"times\":[0.256,0.297,0.253,0.274,0.295,0.252,0.268,0.265,0.248,0.252,0.263,0.266,0.289,0.287,0.277],\"min\":0.248,\"max\":0.297,\"median\":0.266,\"mean\":0.26946666666666663}}"
+          },
+          {
+            "name": "lidofinance-dual-governance / test solidity -vvvv",
+            "value": 2.4032846654491498,
+            "range": "± 0.047004252959573244",
+            "unit": "s",
+            "extra": "{\"times\":[2.381959208450839,2.458153532449715,2.4918198914496226,2.3450390874506906,2.4032846654491498,2.4139140854502097,2.379303349449858,2.4451931764498354,2.3698007004499435,2.478075752450712,2.404310868450068,2.401525148450024,2.490822563450411,2.3992432164499538,2.3645706334501506],\"min\":2.3450390874506906,\"max\":2.4918198914496226,\"median\":2.4032846654491498,\"mean\":2.415134391983412}"
+          },
+          {
+            "name": "lidofinance-dual-governance / test solidity -vvvv (peak RSS)",
+            "value": 1072.7333333333333,
+            "range": "± 24.303047036083665",
+            "unit": "MB",
+            "extra": "{\"times\":[1094,1106,1078,1052,1063,1105,1060,1072,1080,1093,1098,1064,1056,1017,1053],\"min\":1017,\"max\":1106,\"median\":1072,\"mean\":1072.7333333333333,\"stddev\":24.303047036083665}"
+          },
+          {
+            "name": "lidofinance-dual-governance / test solidity -vvvv (cpu)",
+            "value": 21.322416666666665,
+            "range": "± 0.24515460622305454",
+            "unit": "s",
+            "extra": "{\"times\":[21.55415,20.92015,21.05715,21.36815,21.43015,21.757150000000003,21.27715,21.16215,21.55115,21.38315,21.50515,21.29515,20.894150000000003,21.500149999999998,21.18115],\"min\":20.894150000000003,\"max\":21.757150000000003,\"median\":21.36815,\"mean\":21.322416666666665,\"user\":{\"times\":[21.25215,20.59115,20.72415,21.04515,21.14515,21.448150000000002,20.96315,20.85715,21.24615,21.05815,21.18615,20.96915,20.57015,21.17015,20.85115],\"min\":20.57015,\"max\":21.448150000000002,\"median\":21.04515,\"mean\":21.00515},\"system\":{\"times\":[0.302,0.329,0.333,0.323,0.285,0.309,0.314,0.305,0.305,0.325,0.319,0.326,0.324,0.33,0.33],\"min\":0.285,\"max\":0.333,\"median\":0.323,\"mean\":0.3172666666666667}}"
+          },
+          {
+            "name": "openzeppelin-contracts / cold compile",
+            "value": 32.90374712019987,
+            "range": "± 0.23054755213426134",
+            "unit": "s",
+            "extra": "{\"times\":[33.06676885769996,32.74072538269977],\"min\":32.74072538269977,\"max\":33.06676885769996,\"median\":32.90374712019987,\"mean\":32.90374712019987}"
+          },
+          {
+            "name": "openzeppelin-contracts / cold compile (peak RSS)",
+            "value": 2121,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[2121,2121],\"min\":2121,\"max\":2121,\"median\":2121,\"mean\":2121,\"stddev\":0}"
+          },
+          {
+            "name": "openzeppelin-contracts / cold compile (cpu)",
+            "value": 33.74645000000001,
+            "range": "± 0.2262741699796954",
+            "unit": "s",
+            "extra": "{\"times\":[33.90645000000001,33.586450000000006],\"min\":33.586450000000006,\"max\":33.90645000000001,\"median\":33.74645000000001,\"mean\":33.74645000000001,\"user\":{\"times\":[33.074450000000006,32.708450000000006],\"min\":32.708450000000006,\"max\":33.074450000000006,\"median\":32.891450000000006,\"mean\":32.891450000000006},\"system\":{\"times\":[0.832,0.878],\"min\":0.832,\"max\":0.878,\"median\":0.855,\"mean\":0.855}}"
+          },
+          {
+            "name": "openzeppelin-contracts / edit & compile Solidity test with min deps: test/utils/Base58.t.sol",
+            "value": 1.5068103852003347,
+            "range": "± 0.0020260313411369617",
+            "unit": "s",
+            "extra": "{\"times\":[1.5082430057005491,1.5053777647001203],\"min\":1.5053777647001203,\"max\":1.5082430057005491,\"median\":1.5068103852003347,\"mean\":1.5068103852003347}"
+          },
+          {
+            "name": "openzeppelin-contracts / edit & compile Solidity test with min deps: test/utils/Base58.t.sol (peak RSS)",
+            "value": 325.5,
+            "range": "± 9.192388155425117",
+            "unit": "MB",
+            "extra": "{\"times\":[332,319],\"min\":319,\"max\":332,\"median\":325.5,\"mean\":325.5,\"stddev\":9.192388155425117}"
+          },
+          {
+            "name": "openzeppelin-contracts / edit & compile Solidity test with min deps: test/utils/Base58.t.sol (cpu)",
+            "value": 1.7969499999999998,
+            "range": "± 0.0007071067811866267",
+            "unit": "s",
+            "extra": "{\"times\":[1.79745,1.7964499999999999],\"min\":1.7964499999999999,\"max\":1.79745,\"median\":1.7969499999999998,\"mean\":1.7969499999999998,\"user\":{\"times\":[1.59645,1.59845],\"min\":1.59645,\"max\":1.59845,\"median\":1.5974499999999998,\"mean\":1.5974499999999998},\"system\":{\"times\":[0.201,0.198],\"min\":0.198,\"max\":0.201,\"median\":0.1995,\"mean\":0.1995}}"
+          },
+          {
+            "name": "openzeppelin-contracts / edit & compile Solidity test with max deps: test/governance/extensions/GovernorSuperQuorumGreaterThanQuorum.t.sol",
+            "value": 2.0474925957002217,
+            "range": "± 0.008442613136942863",
+            "unit": "s",
+            "extra": "{\"times\":[2.0534624247002884,2.0415227667001545],\"min\":2.0415227667001545,\"max\":2.0534624247002884,\"median\":2.0474925957002217,\"mean\":2.0474925957002217}"
+          },
+          {
+            "name": "openzeppelin-contracts / edit & compile Solidity test with max deps: test/governance/extensions/GovernorSuperQuorumGreaterThanQuorum.t.sol (peak RSS)",
+            "value": 348.5,
+            "range": "± 0.7071067811865476",
+            "unit": "MB",
+            "extra": "{\"times\":[349,348],\"min\":348,\"max\":349,\"median\":348.5,\"mean\":348.5,\"stddev\":0.7071067811865476}"
+          },
+          {
+            "name": "openzeppelin-contracts / edit & compile Solidity test with max deps: test/governance/extensions/GovernorSuperQuorumGreaterThanQuorum.t.sol (cpu)",
+            "value": 2.39595,
+            "range": "± 0.0007071067811867837",
+            "unit": "s",
+            "extra": "{\"times\":[2.39645,2.39545],\"min\":2.39545,\"max\":2.39645,\"median\":2.39595,\"mean\":2.39595,\"user\":{\"times\":[2.17545,2.16145],\"min\":2.16145,\"max\":2.17545,\"median\":2.16845,\"mean\":2.16845},\"system\":{\"times\":[0.221,0.234],\"min\":0.221,\"max\":0.234,\"median\":0.2275,\"mean\":0.2275}}"
+          },
+          {
+            "name": "openzeppelin-contracts / edit & compile Solidity contract: contracts/utils/math/Math.sol",
+            "value": 25.658948253199597,
+            "range": "± 0.03157175704408265",
+            "unit": "s",
+            "extra": "{\"times\":[25.636623649699754,25.681272856699444],\"min\":25.636623649699754,\"max\":25.681272856699444,\"median\":25.658948253199597,\"mean\":25.658948253199597}"
+          },
+          {
+            "name": "openzeppelin-contracts / edit & compile Solidity contract: contracts/utils/math/Math.sol (peak RSS)",
+            "value": 1649,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[1649,1649],\"min\":1649,\"max\":1649,\"median\":1649,\"mean\":1649,\"stddev\":0}"
+          },
+          {
+            "name": "openzeppelin-contracts / edit & compile Solidity contract: contracts/utils/math/Math.sol (cpu)",
+            "value": 26.42045,
+            "range": "± 0.03676955262170019",
+            "unit": "s",
+            "extra": "{\"times\":[26.39445,26.44645],\"min\":26.39445,\"max\":26.44645,\"median\":26.42045,\"mean\":26.42045,\"user\":{\"times\":[25.64145,25.65845],\"min\":25.64145,\"max\":25.65845,\"median\":25.649949999999997,\"mean\":25.649949999999997},\"system\":{\"times\":[0.753,0.788],\"min\":0.753,\"max\":0.788,\"median\":0.7705,\"mean\":0.7705}}"
+          },
+          {
+            "name": "openzeppelin-contracts / warm compile",
+            "value": 0.5319482981496025,
+            "range": "± 0.0012043690180587022",
+            "unit": "s",
+            "extra": "{\"times\":[0.5327999156493228,0.5310966806498822],\"min\":0.5310966806498822,\"max\":0.5327999156493228,\"median\":0.5319482981496025,\"mean\":0.5319482981496025}"
+          },
+          {
+            "name": "openzeppelin-contracts / warm compile (peak RSS)",
+            "value": 252,
+            "range": "± 1.4142135623730951",
+            "unit": "MB",
+            "extra": "{\"times\":[251,253],\"min\":251,\"max\":253,\"median\":252,\"mean\":252,\"stddev\":1.4142135623730951}"
+          },
+          {
+            "name": "openzeppelin-contracts / warm compile (cpu)",
+            "value": 0.75965,
+            "range": "± 0.007071067811865481",
+            "unit": "s",
+            "extra": "{\"times\":[0.76465,0.75465],\"min\":0.75465,\"max\":0.76465,\"median\":0.75965,\"mean\":0.75965,\"user\":{\"times\":[0.6476500000000001,0.64265],\"min\":0.64265,\"max\":0.6476500000000001,\"median\":0.6451500000000001,\"mean\":0.6451500000000001},\"system\":{\"times\":[0.117,0.112],\"min\":0.112,\"max\":0.117,\"median\":0.1145,\"mean\":0.1145}}"
+          },
+          {
+            "name": "openzeppelin-contracts / test mocha",
+            "value": 24.964822137949987,
+            "range": "± 0.35958392037163245",
+            "unit": "s",
+            "extra": "{\"times\":[25.219086366450412,24.710557909449562],\"min\":24.710557909449562,\"max\":25.219086366450412,\"median\":24.964822137949987,\"mean\":24.964822137949987}"
+          },
+          {
+            "name": "openzeppelin-contracts / test mocha (peak RSS)",
+            "value": 2953,
+            "range": "± 8.48528137423857",
+            "unit": "MB",
+            "extra": "{\"times\":[2959,2947],\"min\":2947,\"max\":2959,\"median\":2953,\"mean\":2953,\"stddev\":8.48528137423857}"
+          },
+          {
+            "name": "openzeppelin-contracts / test mocha (cpu)",
+            "value": 28.2489,
+            "range": "± 0.47305443661380064",
+            "unit": "s",
+            "extra": "{\"times\":[28.5834,27.9144],\"min\":27.9144,\"max\":28.5834,\"median\":28.2489,\"mean\":28.2489,\"user\":{\"times\":[27.68545,27.06445],\"min\":27.06445,\"max\":27.68545,\"median\":27.37495,\"mean\":27.37495},\"system\":{\"times\":[0.89795,0.84995],\"min\":0.84995,\"max\":0.89795,\"median\":0.87395,\"mean\":0.87395}}"
+          },
+          {
+            "name": "openzeppelin-contracts / test mocha -vvv",
+            "value": 25.624814195649606,
+            "range": "± 0.15355751831113607",
+            "unit": "s",
+            "extra": "{\"times\":[25.516232633149624,25.733395758149587],\"min\":25.516232633149624,\"max\":25.733395758149587,\"median\":25.624814195649606,\"mean\":25.624814195649606}"
+          },
+          {
+            "name": "openzeppelin-contracts / test mocha -vvv (peak RSS)",
+            "value": 2992,
+            "range": "± 8.48528137423857",
+            "unit": "MB",
+            "extra": "{\"times\":[2986,2998],\"min\":2986,\"max\":2998,\"median\":2992,\"mean\":2992,\"stddev\":8.48528137423857}"
+          },
+          {
+            "name": "openzeppelin-contracts / test mocha -vvv (cpu)",
+            "value": 28.93345,
+            "range": "± 0.17111984104714512",
+            "unit": "s",
+            "extra": "{\"times\":[28.812450000000002,29.054450000000003],\"min\":28.812450000000002,\"max\":29.054450000000003,\"median\":28.93345,\"mean\":28.93345,\"user\":{\"times\":[27.89545,28.10845],\"min\":27.89545,\"max\":28.10845,\"median\":28.00195,\"mean\":28.00195},\"system\":{\"times\":[0.917,0.946],\"min\":0.917,\"max\":0.946,\"median\":0.9315,\"mean\":0.9315}}"
+          },
+          {
+            "name": "openzeppelin-contracts / test mocha -vvvv",
+            "value": 26.70803233975046,
+            "range": "± 0.33163750403595377",
+            "unit": "s",
+            "extra": "{\"times\":[26.473529211750858,26.942535467750066],\"min\":26.473529211750858,\"max\":26.942535467750066,\"median\":26.70803233975046,\"mean\":26.70803233975046}"
+          },
+          {
+            "name": "openzeppelin-contracts / test mocha -vvvv (peak RSS)",
+            "value": 3131,
+            "range": "± 77.78174593052023",
+            "unit": "MB",
+            "extra": "{\"times\":[3186,3076],\"min\":3076,\"max\":3186,\"median\":3131,\"mean\":3131,\"stddev\":77.78174593052023}"
+          },
+          {
+            "name": "openzeppelin-contracts / test mocha -vvvv (cpu)",
+            "value": 30.1798,
+            "range": "± 0.6413458505361986",
+            "unit": "s",
+            "extra": "{\"times\":[29.726300000000002,30.633300000000002],\"min\":29.726300000000002,\"max\":30.633300000000002,\"median\":30.1798,\"mean\":30.1798,\"user\":{\"times\":[28.6843,29.6443],\"min\":28.6843,\"max\":29.6443,\"median\":29.1643,\"mean\":29.1643},\"system\":{\"times\":[1.042,0.989],\"min\":0.989,\"max\":1.042,\"median\":1.0155,\"mean\":1.0155}}"
+          },
+          {
+            "name": "rocketpool / cold compile",
+            "value": 3.7425933595997742,
+            "range": "± 0.02644900458812353",
+            "unit": "s",
+            "extra": "{\"times\":[3.7612956300996707,3.723891089099878],\"min\":3.723891089099878,\"max\":3.7612956300996707,\"median\":3.7425933595997742,\"mean\":3.7425933595997742}"
+          },
+          {
+            "name": "rocketpool / cold compile (peak RSS)",
+            "value": 739,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[739,739],\"min\":739,\"max\":739,\"median\":739,\"mean\":739,\"stddev\":0}"
+          },
+          {
+            "name": "rocketpool / cold compile (cpu)",
+            "value": 6.2813,
+            "range": "± 0.015556349186104216",
+            "unit": "s",
+            "extra": "{\"times\":[6.2923,6.2703],\"min\":6.2703,\"max\":6.2923,\"median\":6.2813,\"mean\":6.2813,\"user\":{\"times\":[5.8283,5.7802999999999995],\"min\":5.7802999999999995,\"max\":5.8283,\"median\":5.8043,\"mean\":5.8043},\"system\":{\"times\":[0.464,0.49],\"min\":0.464,\"max\":0.49,\"median\":0.477,\"mean\":0.477}}"
+          },
+          {
+            "name": "rocketpool / edit & compile Solidity test with min deps: test-solidity/util/LinkedListStorage.t.sol",
+            "value": 1.3508705356004183,
+            "range": "± 0.00322512887833803",
+            "unit": "s",
+            "extra": "{\"times\":[1.3531510461004916,1.3485900251003449],\"min\":1.3485900251003449,\"max\":1.3531510461004916,\"median\":1.3508705356004183,\"mean\":1.3508705356004183}"
+          },
+          {
+            "name": "rocketpool / edit & compile Solidity test with min deps: test-solidity/util/LinkedListStorage.t.sol (peak RSS)",
+            "value": 308,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[308,308],\"min\":308,\"max\":308,\"median\":308,\"mean\":308,\"stddev\":0}"
+          },
+          {
+            "name": "rocketpool / edit & compile Solidity test with min deps: test-solidity/util/LinkedListStorage.t.sol (cpu)",
+            "value": 1.5853000000000002,
+            "range": "± 0.016970562748476997",
+            "unit": "s",
+            "extra": "{\"times\":[1.5973,1.5733000000000001],\"min\":1.5733000000000001,\"max\":1.5973,\"median\":1.5853000000000002,\"mean\":1.5853000000000002,\"user\":{\"times\":[1.4533,1.4203000000000001],\"min\":1.4203000000000001,\"max\":1.4533,\"median\":1.4368,\"mean\":1.4368},\"system\":{\"times\":[0.144,0.153],\"min\":0.144,\"max\":0.153,\"median\":0.1485,\"mean\":0.1485}}"
+          },
+          {
+            "name": "rocketpool / edit & compile Solidity test with max deps: test-solidity/node/RocketNodeDeposit.t.sol",
+            "value": 1.3284778241002466,
+            "range": "± 0.0021920861764929424",
+            "unit": "s",
+            "extra": "{\"times\":[1.3269277850999033,1.3300278631005902],\"min\":1.3269277850999033,\"max\":1.3300278631005902,\"median\":1.3284778241002466,\"mean\":1.3284778241002466}"
+          },
+          {
+            "name": "rocketpool / edit & compile Solidity test with max deps: test-solidity/node/RocketNodeDeposit.t.sol (peak RSS)",
+            "value": 305,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[305,305],\"min\":305,\"max\":305,\"median\":305,\"mean\":305,\"stddev\":0}"
+          },
+          {
+            "name": "rocketpool / edit & compile Solidity test with max deps: test-solidity/node/RocketNodeDeposit.t.sol (cpu)",
+            "value": 1.5548,
+            "range": "± 0.002121320343559723",
+            "unit": "s",
+            "extra": "{\"times\":[1.5533,1.5563],\"min\":1.5533,\"max\":1.5563,\"median\":1.5548,\"mean\":1.5548,\"user\":{\"times\":[1.3773,1.3843],\"min\":1.3773,\"max\":1.3843,\"median\":1.3808,\"mean\":1.3808},\"system\":{\"times\":[0.176,0.172],\"min\":0.172,\"max\":0.176,\"median\":0.174,\"mean\":0.174}}"
+          },
+          {
+            "name": "rocketpool / edit & compile Solidity contract: contracts/interface/RocketStorageInterface.sol",
+            "value": 3.656822756100399,
+            "range": "± 0.02186224826453715",
+            "unit": "s",
+            "extra": "{\"times\":[3.6722817001002372,3.641363812100561],\"min\":3.641363812100561,\"max\":3.6722817001002372,\"median\":3.656822756100399,\"mean\":3.656822756100399}"
+          },
+          {
+            "name": "rocketpool / edit & compile Solidity contract: contracts/interface/RocketStorageInterface.sol (peak RSS)",
+            "value": 723,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[723,723],\"min\":723,\"max\":723,\"median\":723,\"mean\":723,\"stddev\":0}"
+          },
+          {
+            "name": "rocketpool / edit & compile Solidity contract: contracts/interface/RocketStorageInterface.sol (cpu)",
+            "value": 6.1518,
+            "range": "± 0.07141778489984128",
+            "unit": "s",
+            "extra": "{\"times\":[6.2023,6.1013],\"min\":6.1013,\"max\":6.2023,\"median\":6.1518,\"mean\":6.1518,\"user\":{\"times\":[5.7583,5.6433],\"min\":5.6433,\"max\":5.7583,\"median\":5.7008,\"mean\":5.7008},\"system\":{\"times\":[0.444,0.458],\"min\":0.444,\"max\":0.458,\"median\":0.451,\"mean\":0.451}}"
+          },
+          {
+            "name": "rocketpool / warm compile",
+            "value": 0.35121960300006905,
+            "range": "± 0.000006361840243428491",
+            "unit": "s",
+            "extra": "{\"times\":[0.351224101500446,0.35121510449969207],\"min\":0.35121510449969207,\"max\":0.351224101500446,\"median\":0.35121960300006905,\"mean\":0.35121960300006905}"
+          },
+          {
+            "name": "rocketpool / warm compile (peak RSS)",
+            "value": 172,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[172,172],\"min\":172,\"max\":172,\"median\":172,\"mean\":172,\"stddev\":0}"
+          },
+          {
+            "name": "rocketpool / warm compile (cpu)",
+            "value": 0.46545000000000003,
+            "range": "± 0.0014142135623730963",
+            "unit": "s",
+            "extra": "{\"times\":[0.46645000000000003,0.46445000000000003],\"min\":0.46445000000000003,\"max\":0.46645000000000003,\"median\":0.46545000000000003,\"mean\":0.46545000000000003,\"user\":{\"times\":[0.40445000000000003,0.38845],\"min\":0.38845,\"max\":0.40445000000000003,\"median\":0.39645,\"mean\":0.39645},\"system\":{\"times\":[0.062,0.076],\"min\":0.062,\"max\":0.076,\"median\":0.069,\"mean\":0.069}}"
+          },
+          {
+            "name": "rocketpool / test mocha",
+            "value": 181.86377758300063,
+            "range": "± 3.4650386641586035",
+            "unit": "s",
+            "extra": "{\"times\":[179.41362524650052,184.31392991950077],\"min\":179.41362524650052,\"max\":184.31392991950077,\"median\":181.86377758300063,\"mean\":181.86377758300063}"
+          },
+          {
+            "name": "rocketpool / test mocha (peak RSS)",
+            "value": 1689.5,
+            "range": "± 4.949747468305833",
+            "unit": "MB",
+            "extra": "{\"times\":[1693,1686],\"min\":1686,\"max\":1693,\"median\":1689.5,\"mean\":1689.5,\"stddev\":4.949747468305833}"
+          },
+          {
+            "name": "rocketpool / test mocha (cpu)",
+            "value": 192.83445,
+            "range": "± 3.404012044632015",
+            "unit": "s",
+            "extra": "{\"times\":[190.42745000000002,195.24145],\"min\":190.42745000000002,\"max\":195.24145,\"median\":192.83445,\"mean\":192.83445,\"user\":{\"times\":[189.08545,193.91545],\"min\":189.08545,\"max\":193.91545,\"median\":191.50045,\"mean\":191.50045},\"system\":{\"times\":[1.342,1.326],\"min\":1.326,\"max\":1.342,\"median\":1.334,\"mean\":1.334}}"
+          },
+          {
+            "name": "rocketpool / test mocha -vvv",
+            "value": 182.9040476470495,
+            "range": "± 3.406610216575723",
+            "unit": "s",
+            "extra": "{\"times\":[180.49521046204944,185.31288483204958],\"min\":180.49521046204944,\"max\":185.31288483204958,\"median\":182.9040476470495,\"mean\":182.9040476470495}"
+          },
+          {
+            "name": "rocketpool / test mocha -vvv (peak RSS)",
+            "value": 1718,
+            "range": "± 11.313708498984761",
+            "unit": "MB",
+            "extra": "{\"times\":[1726,1710],\"min\":1710,\"max\":1726,\"median\":1718,\"mean\":1718,\"stddev\":11.313708498984761}"
+          },
+          {
+            "name": "rocketpool / test mocha -vvv (cpu)",
+            "value": 194.6679,
+            "range": "± 3.4004765107261257",
+            "unit": "s",
+            "extra": "{\"times\":[192.2634,197.07240000000002],\"min\":192.2634,\"max\":197.07240000000002,\"median\":194.6679,\"mean\":194.6679,\"user\":{\"times\":[190.9494,195.7264],\"min\":190.9494,\"max\":195.7264,\"median\":193.3379,\"mean\":193.3379},\"system\":{\"times\":[1.314,1.346],\"min\":1.314,\"max\":1.346,\"median\":1.33,\"mean\":1.33}}"
+          },
+          {
+            "name": "rocketpool / test mocha -vvvv",
+            "value": 192.01419899465054,
+            "range": "± 2.3427950481819457",
+            "unit": "s",
+            "extra": "{\"times\":[193.67080526015027,190.35759272915084],\"min\":190.35759272915084,\"max\":193.67080526015027,\"median\":192.01419899465054,\"mean\":192.01419899465054}"
+          },
+          {
+            "name": "rocketpool / test mocha -vvvv (peak RSS)",
+            "value": 1591.5,
+            "range": "± 2.1213203435596424",
+            "unit": "MB",
+            "extra": "{\"times\":[1590,1593],\"min\":1590,\"max\":1593,\"median\":1591.5,\"mean\":1591.5,\"stddev\":2.1213203435596424}"
+          },
+          {
+            "name": "rocketpool / test mocha -vvvv (cpu)",
+            "value": 207.22095000000002,
+            "range": "± 3.0525799743823305",
+            "unit": "s",
+            "extra": "{\"times\":[209.37945000000002,205.06245],\"min\":205.06245,\"max\":209.37945000000002,\"median\":207.22095000000002,\"mean\":207.22095000000002,\"user\":{\"times\":[207.72845,203.48345],\"min\":203.48345,\"max\":207.72845,\"median\":205.60595,\"mean\":205.60595},\"system\":{\"times\":[1.651,1.579],\"min\":1.579,\"max\":1.651,\"median\":1.615,\"mean\":1.615}}"
+          },
+          {
+            "name": "uniswap-v4-core / cold compile",
+            "value": 114.4300002380501,
+            "range": "± 0.3506030101761245",
+            "unit": "s",
+            "extra": "{\"times\":[114.18208647205014,114.67791400405005],\"min\":114.18208647205014,\"max\":114.67791400405005,\"median\":114.4300002380501,\"mean\":114.4300002380501}"
+          },
+          {
+            "name": "uniswap-v4-core / cold compile (peak RSS)",
+            "value": 5125,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[5125,5125],\"min\":5125,\"max\":5125,\"median\":5125,\"mean\":5125,\"stddev\":0}"
+          },
+          {
+            "name": "uniswap-v4-core / cold compile (cpu)",
+            "value": 114.76105000000001,
+            "range": "± 0.344361002437855",
+            "unit": "s",
+            "extra": "{\"times\":[114.51755,115.00455000000001],\"min\":114.51755,\"max\":115.00455000000001,\"median\":114.76105000000001,\"mean\":114.76105000000001,\"user\":{\"times\":[113.50955,113.99755],\"min\":113.50955,\"max\":113.99755,\"median\":113.75355,\"mean\":113.75355},\"system\":{\"times\":[1.008,1.007],\"min\":1.007,\"max\":1.008,\"median\":1.0074999999999998,\"mean\":1.0074999999999998}}"
+          },
+          {
+            "name": "uniswap-v4-core / edit & compile Solidity test with min deps: test/libraries/BitMath.t.sol",
+            "value": 1.939884856049763,
+            "range": "± 0.01939595315063824",
+            "unit": "s",
+            "extra": "{\"times\":[1.9261698460493701,1.953599866050156],\"min\":1.9261698460493701,\"max\":1.953599866050156,\"median\":1.939884856049763,\"mean\":1.939884856049763}"
+          },
+          {
+            "name": "uniswap-v4-core / edit & compile Solidity test with min deps: test/libraries/BitMath.t.sol (peak RSS)",
+            "value": 334,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[334,334],\"min\":334,\"max\":334,\"median\":334,\"mean\":334,\"stddev\":0}"
+          },
+          {
+            "name": "uniswap-v4-core / edit & compile Solidity test with min deps: test/libraries/BitMath.t.sol (cpu)",
+            "value": 2.13155,
+            "range": "± 0.018384776310850094",
+            "unit": "s",
+            "extra": "{\"times\":[2.11855,2.1445499999999997],\"min\":2.11855,\"max\":2.1445499999999997,\"median\":2.13155,\"mean\":2.13155,\"user\":{\"times\":[1.96355,1.98555],\"min\":1.96355,\"max\":1.98555,\"median\":1.9745499999999998,\"mean\":1.9745499999999998},\"system\":{\"times\":[0.155,0.159],\"min\":0.155,\"max\":0.159,\"median\":0.157,\"mean\":0.157}}"
+          },
+          {
+            "name": "uniswap-v4-core / edit & compile Solidity test with max deps: test/PoolManager.t.sol",
+            "value": 17.19304169555041,
+            "range": "± 0.027329734368715417",
+            "unit": "s",
+            "extra": "{\"times\":[17.212366736050555,17.173716655050264],\"min\":17.173716655050264,\"max\":17.212366736050555,\"median\":17.19304169555041,\"mean\":17.19304169555041}"
+          },
+          {
+            "name": "uniswap-v4-core / edit & compile Solidity test with max deps: test/PoolManager.t.sol (peak RSS)",
+            "value": 966,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[966,966],\"min\":966,\"max\":966,\"median\":966,\"mean\":966,\"stddev\":0}"
+          },
+          {
+            "name": "uniswap-v4-core / edit & compile Solidity test with max deps: test/PoolManager.t.sol (cpu)",
+            "value": 17.384549999999997,
+            "range": "± 0.01555634918610296",
+            "unit": "s",
+            "extra": "{\"times\":[17.395549999999997,17.373549999999998],\"min\":17.373549999999998,\"max\":17.395549999999997,\"median\":17.384549999999997,\"mean\":17.384549999999997,\"user\":{\"times\":[17.094549999999998,17.08955],\"min\":17.08955,\"max\":17.094549999999998,\"median\":17.09205,\"mean\":17.09205},\"system\":{\"times\":[0.301,0.284],\"min\":0.284,\"max\":0.301,\"median\":0.2925,\"mean\":0.2925}}"
+          },
+          {
+            "name": "uniswap-v4-core / edit & compile Solidity contract: src/types/Currency.sol",
+            "value": 104.63713727504933,
+            "range": "± 0.2888094237438983",
+            "unit": "s",
+            "extra": "{\"times\":[104.43291817304943,104.84135637704921],\"min\":104.43291817304943,\"max\":104.84135637704921,\"median\":104.63713727504933,\"mean\":104.63713727504933}"
+          },
+          {
+            "name": "uniswap-v4-core / edit & compile Solidity contract: src/types/Currency.sol (peak RSS)",
+            "value": 4567,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[4567,4567],\"min\":4567,\"max\":4567,\"median\":4567,\"mean\":4567,\"stddev\":0}"
+          },
+          {
+            "name": "uniswap-v4-core / edit & compile Solidity contract: src/types/Currency.sol (cpu)",
+            "value": 104.90955,
+            "range": "± 0.2955706345359713",
+            "unit": "s",
+            "extra": "{\"times\":[104.70055,105.11855],\"min\":104.70055,\"max\":105.11855,\"median\":104.90955,\"mean\":104.90955,\"user\":{\"times\":[103.77755,104.22355],\"min\":103.77755,\"max\":104.22355,\"median\":104.00055,\"mean\":104.00055},\"system\":{\"times\":[0.923,0.895],\"min\":0.895,\"max\":0.923,\"median\":0.909,\"mean\":0.909}}"
+          },
+          {
+            "name": "uniswap-v4-core / warm compile",
+            "value": 0.27174302834970876,
+            "range": "± 0.002964441235380415",
+            "unit": "s",
+            "extra": "{\"times\":[0.26964685184974224,0.2738392048496753],\"min\":0.26964685184974224,\"max\":0.2738392048496753,\"median\":0.27174302834970876,\"mean\":0.27174302834970876}"
+          },
+          {
+            "name": "uniswap-v4-core / warm compile (peak RSS)",
+            "value": 150.5,
+            "range": "± 0.7071067811865476",
+            "unit": "MB",
+            "extra": "{\"times\":[150,151],\"min\":150,\"max\":151,\"median\":150.5,\"mean\":150.5,\"stddev\":0.7071067811865476}"
+          },
+          {
+            "name": "uniswap-v4-core / warm compile (cpu)",
+            "value": 0.3653,
+            "range": "± 0.0014142135623730963",
+            "unit": "s",
+            "extra": "{\"times\":[0.3663,0.3643],\"min\":0.3643,\"max\":0.3663,\"median\":0.3653,\"mean\":0.3653,\"user\":{\"times\":[0.31235,0.30735],\"min\":0.30735,\"max\":0.31235,\"median\":0.30985,\"mean\":0.30985},\"system\":{\"times\":[0.05395,0.05695],\"min\":0.05395,\"max\":0.05695,\"median\":0.05545,\"mean\":0.05545}}"
+          },
+          {
+            "name": "uniswap-v4-core / test solidity",
+            "value": 2.7346401314222155,
+            "range": "± 0.06692578742151757",
+            "unit": "s",
+            "extra": "{\"times\":[2.6820554981995373,2.699380878199823,2.8292587272003296,2.6585952781997624,2.828884635200724,2.802871520199813,2.7154551051994784,2.712520764200017,2.682738776200451],\"min\":2.6585952781997624,\"max\":2.8292587272003296,\"median\":2.712520764200017,\"mean\":2.7346401314222155}"
+          },
+          {
+            "name": "uniswap-v4-core / test solidity (peak RSS)",
+            "value": 683.1111111111111,
+            "range": "± 14.751647742239207",
+            "unit": "MB",
+            "extra": "{\"times\":[683,672,664,700,698,661,689,683,698],\"min\":661,\"max\":700,\"median\":683,\"mean\":683.1111111111111,\"stddev\":14.751647742239207}"
+          },
+          {
+            "name": "uniswap-v4-core / test solidity (cpu)",
+            "value": 27.733694444444446,
+            "range": "± 0.23182704280945704",
+            "unit": "s",
+            "extra": "{\"times\":[27.70025,27.600250000000003,27.57625,27.305250000000004,27.949250000000003,27.62625,27.941250000000004,27.897250000000003,28.007250000000003],\"min\":27.305250000000004,\"max\":28.007250000000003,\"median\":27.70025,\"mean\":27.733694444444446,\"user\":{\"times\":[27.1353,27.093300000000003,27.0793,26.791300000000003,27.436300000000003,27.1143,27.395300000000002,27.346300000000003,27.453300000000002],\"min\":26.791300000000003,\"max\":27.453300000000002,\"median\":27.1353,\"mean\":27.20496666666667},\"system\":{\"times\":[0.56495,0.50695,0.49695,0.51395,0.51295,0.51195,0.54595,0.55095,0.55395],\"min\":0.49695,\"max\":0.56495,\"median\":0.51395,\"mean\":0.5287277777777778}}"
+          },
+          {
+            "name": "uniswap-v4-core / test solidity -vvv",
+            "value": 3.4778108103943417,
+            "range": "± 0.0692109406106553",
+            "unit": "s",
+            "extra": "{\"times\":[3.4369292159498204,3.4535515469497535,3.4932716159493196,3.4470612389499786,3.472102079950133,3.559403489949973,3.3854792469505686,3.4397359249497295,3.6127629339498],\"min\":3.3854792469505686,\"max\":3.6127629339498,\"median\":3.4535515469497535,\"mean\":3.4778108103943417}"
+          },
+          {
+            "name": "uniswap-v4-core / test solidity -vvv (peak RSS)",
+            "value": 754.4444444444445,
+            "range": "± 26.898471662490007",
+            "unit": "MB",
+            "extra": "{\"times\":[717,790,748,793,773,732,747,729,761],\"min\":717,\"max\":793,\"median\":748,\"mean\":754.4444444444445,\"stddev\":26.898471662490007}"
+          },
+          {
+            "name": "uniswap-v4-core / test solidity -vvv (cpu)",
+            "value": 36.087894444444444,
+            "range": "± 0.25875814533609864",
+            "unit": "s",
+            "extra": "{\"times\":[36.21145,36.30645,35.69545,35.85745000000001,36.48845000000001,35.94845000000001,35.85645,36.22945,36.19745],\"min\":35.69545,\"max\":36.48845000000001,\"median\":36.19745,\"mean\":36.087894444444444,\"user\":{\"times\":[35.69545,35.72945,35.12145,35.294450000000005,35.907450000000004,35.367450000000005,35.315450000000006,35.66545,35.60345],\"min\":35.12145,\"max\":35.907450000000004,\"median\":35.60345,\"mean\":35.522227777777786},\"system\":{\"times\":[0.516,0.577,0.574,0.563,0.581,0.581,0.541,0.564,0.594],\"min\":0.516,\"max\":0.594,\"median\":0.574,\"mean\":0.5656666666666665}}"
+          },
+          {
+            "name": "uniswap-v4-core / test solidity -vvvv",
+            "value": 3.5350328732223195,
+            "range": "± 0.021923248021213086",
+            "unit": "s",
+            "extra": "{\"times\":[3.538984624000499,3.551577680000337,3.5465177530006042,3.5315018169994,3.496120279000374,3.51248483399977,3.5373682259994093,3.5717336090004537,3.5290070370000324],\"min\":3.496120279000374,\"max\":3.5717336090004537,\"median\":3.5373682259994093,\"mean\":3.5350328732223195}"
+          },
+          {
+            "name": "uniswap-v4-core / test solidity -vvvv (peak RSS)",
+            "value": 719.6666666666666,
+            "range": "± 27.825348155953055",
+            "unit": "MB",
+            "extra": "{\"times\":[729,723,732,732,744,730,726,649,712],\"min\":649,\"max\":744,\"median\":729,\"mean\":719.6666666666666,\"stddev\":27.825348155953055}"
+          },
+          {
+            "name": "uniswap-v4-core / test solidity -vvvv (cpu)",
+            "value": 36.52451111111111,
+            "range": "± 0.20294299966027746",
+            "unit": "s",
+            "extra": "{\"times\":[36.1124,36.4494,36.6304,36.6824,36.7944,36.5534,36.4804,36.3644,36.653400000000005],\"min\":36.1124,\"max\":36.7944,\"median\":36.5534,\"mean\":36.52451111111111,\"user\":{\"times\":[35.5034,35.8964,36.0304,36.1364,36.1754,35.9804,35.8464,35.7584,36.0354],\"min\":35.5034,\"max\":36.1754,\"median\":35.9804,\"mean\":35.929177777777774},\"system\":{\"times\":[0.609,0.553,0.6,0.546,0.619,0.573,0.634,0.606,0.618],\"min\":0.546,\"max\":0.634,\"median\":0.606,\"mean\":0.5953333333333333}}"
+          },
+          {
+            "name": "uniswap-x / cold compile",
+            "value": 20.302681001349768,
+            "range": "± 0.06320074377581447",
+            "unit": "s",
+            "extra": "{\"times\":[20.34737067584968,20.257991326849858],\"min\":20.257991326849858,\"max\":20.34737067584968,\"median\":20.302681001349768,\"mean\":20.302681001349768}"
+          },
+          {
+            "name": "uniswap-x / cold compile (peak RSS)",
+            "value": 1525,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[1525,1525],\"min\":1525,\"max\":1525,\"median\":1525,\"mean\":1525,\"stddev\":0}"
+          },
+          {
+            "name": "uniswap-x / cold compile (cpu)",
+            "value": 26.8843,
+            "range": "± 0.1400071426749367",
+            "unit": "s",
+            "extra": "{\"times\":[26.9833,26.7853],\"min\":26.7853,\"max\":26.9833,\"median\":26.8843,\"mean\":26.8843,\"user\":{\"times\":[26.09535,25.90835],\"min\":25.90835,\"max\":26.09535,\"median\":26.001849999999997,\"mean\":26.001849999999997},\"system\":{\"times\":[0.88795,0.87695],\"min\":0.87695,\"max\":0.88795,\"median\":0.88245,\"mean\":0.88245}}"
+          },
+          {
+            "name": "uniswap-x / edit & compile Solidity test with min deps: test/lib/CosignerLib.t.sol",
+            "value": 1.3975987683496904,
+            "range": "± 0.0017483533361427506",
+            "unit": "s",
+            "extra": "{\"times\":[1.398835040849587,1.3963624958497938],\"min\":1.3963624958497938,\"max\":1.398835040849587,\"median\":1.3975987683496904,\"mean\":1.3975987683496904}"
+          },
+          {
+            "name": "uniswap-x / edit & compile Solidity test with min deps: test/lib/CosignerLib.t.sol (peak RSS)",
+            "value": 299,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[299,299],\"min\":299,\"max\":299,\"median\":299,\"mean\":299,\"stddev\":0}"
+          },
+          {
+            "name": "uniswap-x / edit & compile Solidity test with min deps: test/lib/CosignerLib.t.sol (cpu)",
+            "value": 1.6473,
+            "range": "± 0.007071067811865481",
+            "unit": "s",
+            "extra": "{\"times\":[1.6522999999999999,1.6422999999999999],\"min\":1.6422999999999999,\"max\":1.6522999999999999,\"median\":1.6473,\"mean\":1.6473,\"user\":{\"times\":[1.49535,1.46935],\"min\":1.46935,\"max\":1.49535,\"median\":1.4823499999999998,\"mean\":1.4823499999999998},\"system\":{\"times\":[0.15695,0.17295],\"min\":0.15695,\"max\":0.17295,\"median\":0.16494999999999999,\"mean\":0.16494999999999999}}"
+          },
+          {
+            "name": "uniswap-x / edit & compile Solidity test with max deps: test/reactors/V3DutchOrderReactor.t.sol",
+            "value": 3.448843181850342,
+            "range": "± 0.002541914527857756",
+            "unit": "s",
+            "extra": "{\"times\":[3.4470457768504974,3.450640586850187],\"min\":3.4470457768504974,\"max\":3.450640586850187,\"median\":3.448843181850342,\"mean\":3.448843181850342}"
+          },
+          {
+            "name": "uniswap-x / edit & compile Solidity test with max deps: test/reactors/V3DutchOrderReactor.t.sol (peak RSS)",
+            "value": 415,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[415,415],\"min\":415,\"max\":415,\"median\":415,\"mean\":415,\"stddev\":0}"
+          },
+          {
+            "name": "uniswap-x / edit & compile Solidity test with max deps: test/reactors/V3DutchOrderReactor.t.sol (cpu)",
+            "value": 3.7323000000000004,
+            "range": "± 0.014142135623730649",
+            "unit": "s",
+            "extra": "{\"times\":[3.7423,3.7223000000000006],\"min\":3.7223000000000006,\"max\":3.7423,\"median\":3.7323000000000004,\"mean\":3.7323000000000004,\"user\":{\"times\":[3.5223500000000003,3.4973500000000004],\"min\":3.4973500000000004,\"max\":3.5223500000000003,\"median\":3.50985,\"mean\":3.50985},\"system\":{\"times\":[0.21995,0.22495],\"min\":0.21995,\"max\":0.22495,\"median\":0.22245,\"mean\":0.22245}}"
+          },
+          {
+            "name": "uniswap-x / edit & compile Solidity contract: src/base/ReactorStructs.sol",
+            "value": 19.20973141585006,
+            "range": "± 0.011183494784497648",
+            "unit": "s",
+            "extra": "{\"times\":[19.217639340849544,19.20182349085058],\"min\":19.20182349085058,\"max\":19.217639340849544,\"median\":19.20973141585006,\"mean\":19.20973141585006}"
+          },
+          {
+            "name": "uniswap-x / edit & compile Solidity contract: src/base/ReactorStructs.sol (peak RSS)",
+            "value": 1487,
+            "range": "± 0",
+            "unit": "MB",
+            "extra": "{\"times\":[1487,1487],\"min\":1487,\"max\":1487,\"median\":1487,\"mean\":1487,\"stddev\":0}"
+          },
+          {
+            "name": "uniswap-x / edit & compile Solidity contract: src/base/ReactorStructs.sol (cpu)",
+            "value": 19.6523,
+            "range": "± 0.0070710678118640685",
+            "unit": "s",
+            "extra": "{\"times\":[19.6573,19.6473],\"min\":19.6473,\"max\":19.6573,\"median\":19.6523,\"mean\":19.6523,\"user\":{\"times\":[19.03335,19.06435],\"min\":19.03335,\"max\":19.06435,\"median\":19.04885,\"mean\":19.04885},\"system\":{\"times\":[0.62395,0.58295],\"min\":0.58295,\"max\":0.62395,\"median\":0.60345,\"mean\":0.60345}}"
+          },
+          {
+            "name": "uniswap-x / warm compile",
+            "value": 0.32787527924985627,
+            "range": "± 0.0030696884231904286",
+            "unit": "s",
+            "extra": "{\"times\":[0.3257046817496885,0.33004587675002406],\"min\":0.3257046817496885,\"max\":0.33004587675002406,\"median\":0.32787527924985627,\"mean\":0.32787527924985627}"
+          },
+          {
+            "name": "uniswap-x / warm compile (peak RSS)",
+            "value": 181.5,
+            "range": "± 4.949747468305833",
+            "unit": "MB",
+            "extra": "{\"times\":[185,178],\"min\":178,\"max\":185,\"median\":181.5,\"mean\":181.5,\"stddev\":4.949747468305833}"
+          },
+          {
+            "name": "uniswap-x / warm compile (cpu)",
+            "value": 0.48230000000000006,
+            "range": "± 0.002828427124746232",
+            "unit": "s",
+            "extra": "{\"times\":[0.4803,0.48430000000000006],\"min\":0.4803,\"max\":0.48430000000000006,\"median\":0.48230000000000006,\"mean\":0.48230000000000006,\"user\":{\"times\":[0.4073,0.40030000000000004],\"min\":0.40030000000000004,\"max\":0.4073,\"median\":0.40380000000000005,\"mean\":0.40380000000000005},\"system\":{\"times\":[0.073,0.084],\"min\":0.073,\"max\":0.084,\"median\":0.0785,\"mean\":0.0785}}"
+          },
+          {
+            "name": "uniswap-x / test solidity",
+            "value": 7.238672402750561,
+            "range": "± 0.015967666836532557",
+            "unit": "s",
+            "extra": "{\"times\":[7.249963248250401,7.227381557250721],\"min\":7.227381557250721,\"max\":7.249963248250401,\"median\":7.238672402750561,\"mean\":7.238672402750561}"
+          },
+          {
+            "name": "uniswap-x / test solidity (peak RSS)",
+            "value": 746,
+            "range": "± 9.899494936611665",
+            "unit": "MB",
+            "extra": "{\"times\":[753,739],\"min\":739,\"max\":753,\"median\":746,\"mean\":746,\"stddev\":9.899494936611665}"
+          },
+          {
+            "name": "uniswap-x / test solidity (cpu)",
+            "value": 40.7284,
+            "range": "± 0.06081118318204204",
+            "unit": "s",
+            "extra": "{\"times\":[40.6854,40.7714],\"min\":40.6854,\"max\":40.7714,\"median\":40.7284,\"mean\":40.7284,\"user\":{\"times\":[36.2184,36.2074],\"min\":36.2074,\"max\":36.2184,\"median\":36.212900000000005,\"mean\":36.212900000000005},\"system\":{\"times\":[4.467,4.564],\"min\":4.467,\"max\":4.564,\"median\":4.515499999999999,\"mean\":4.515499999999999}}"
+          },
+          {
+            "name": "uniswap-x / test solidity -vvv",
+            "value": 7.441884415249714,
+            "range": "± 0.027576332201677437",
+            "unit": "s",
+            "extra": "{\"times\":[7.461383826749772,7.422385003749654],\"min\":7.422385003749654,\"max\":7.461383826749772,\"median\":7.441884415249714,\"mean\":7.441884415249714}"
+          },
+          {
+            "name": "uniswap-x / test solidity -vvv (peak RSS)",
+            "value": 777,
+            "range": "± 16.97056274847714",
+            "unit": "MB",
+            "extra": "{\"times\":[789,765],\"min\":765,\"max\":789,\"median\":777,\"mean\":777,\"stddev\":16.97056274847714}"
+          },
+          {
+            "name": "uniswap-x / test solidity -vvv (cpu)",
+            "value": 43.2471,
+            "range": "± 0.20152543263816866",
+            "unit": "s",
+            "extra": "{\"times\":[43.1046,43.3896],\"min\":43.1046,\"max\":43.3896,\"median\":43.2471,\"mean\":43.2471,\"user\":{\"times\":[38.5346,38.8406],\"min\":38.5346,\"max\":38.8406,\"median\":38.6876,\"mean\":38.6876},\"system\":{\"times\":[4.57,4.549],\"min\":4.549,\"max\":4.57,\"median\":4.5595,\"mean\":4.5595}}"
+          },
+          {
+            "name": "uniswap-x / test solidity -vvvv",
+            "value": 7.47392793324981,
+            "range": "± 0.059097265946256916",
+            "unit": "s",
+            "extra": "{\"times\":[7.432139855749626,7.515716010749992],\"min\":7.432139855749626,\"max\":7.515716010749992,\"median\":7.47392793324981,\"mean\":7.47392793324981}"
+          },
+          {
+            "name": "uniswap-x / test solidity -vvvv (peak RSS)",
+            "value": 842.5,
+            "range": "± 14.849242404917497",
+            "unit": "MB",
+            "extra": "{\"times\":[853,832],\"min\":832,\"max\":853,\"median\":842.5,\"mean\":842.5,\"stddev\":14.849242404917497}"
+          },
+          {
+            "name": "uniswap-x / test solidity -vvvv (cpu)",
+            "value": 43.58540000000001,
+            "range": "± 0.13576450198781725",
+            "unit": "s",
+            "extra": "{\"times\":[43.681400000000004,43.4894],\"min\":43.4894,\"max\":43.681400000000004,\"median\":43.58540000000001,\"mean\":43.58540000000001,\"user\":{\"times\":[39.025400000000005,38.8354],\"min\":38.8354,\"max\":39.025400000000005,\"median\":38.930400000000006,\"mean\":38.930400000000006},\"system\":{\"times\":[4.656,4.654],\"min\":4.654,\"max\":4.656,\"median\":4.654999999999999,\"mean\":4.654999999999999}}"
           }
         ]
       }
